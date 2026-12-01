@@ -7,6 +7,7 @@ A single-page website for Whispering Willows, a small estate stay at Cheenakolly
 | Path | What it is |
 | --- | --- |
 | `index.html` | The live page. **Generated**: do not edit it directly. |
+| `credits.html` | Credits and licences for the wildlife photos and 3D models. Not linked from the site or deployed at present (see Credits below). |
 | `whispering-willows.html` | The source of the page. Edit this one. |
 | `wild3d.module.js` | The 3D elephant-herd scene (three.js). It is copied into the page by the build step. |
 | `build_index.py` | Builds `index.html` from the two files above. |
@@ -66,7 +67,7 @@ The domain may still be running the old WordPress site. Before replacing it:
 
 - Open `https://whisperingwillows.in/` in a private window. The hero photo, room photos and wildlife photos should load, and the elephant herd should start moving as you scroll to it.
 - Open the browser's developer tools (F12) → **Console**. There should be no red errors. **Network** should show `models/elephant.glb` loading with status 200.
-- On a phone, check that the WhatsApp and Call buttons work.
+- On a phone, check that the WhatsApp button works.
 - Share the link in WhatsApp, or test it at https://www.opengraph.xyz/, to see the preview image.
 
 ### Updating the site later
@@ -92,4 +93,4 @@ Original high-resolution photos would also look better than the current ones, wh
 
 ## Credits
 
-Wildlife photographs (CC BY-SA 4.0 / CC BY 2.0, via Wikimedia Commons), 3D models (CC BY 4.0) and Poly Haven assets (CC0) are credited, with licence links, in the footer of the page. Keep those credits if you change the media.
+Wildlife photographs (CC BY-SA 4.0 / CC BY 2.0, via Wikimedia Commons), 3D models (CC BY 4.0) and Poly Haven assets (CC0) are listed with licence links in `site/credits.html`. At the owners' request that page is not linked from the site. Their licences (CC BY / CC BY-SA) require visible credit to the creators, so before launch either link the page again (add it to the deploy zip and `.cpanel.yml`) or replace those photos and models with ones you own.

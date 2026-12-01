@@ -29,7 +29,6 @@
     "https://whisperingwillows.in/img/whispering-willows-deck-view.jpg",
     "https://whisperingwillows.in/img/whispering-willows-deluxe-suite.jpg"
   ],
-  "telephone": "+91-8514005000",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Ruby Estate, Mannuvayal, Cheenakolly",
@@ -53,7 +52,6 @@
     { "@type": "HotelRoom", "name": "Superior Room", "description": "Spacious, well-lit room with rustic wooden furniture and an ensuite bathroom." },
     { "@type": "HotelRoom", "name": "Family Room", "description": "Four-bed room for families with an ensuite bathroom.", "occupancy": { "@type": "QuantitativeValue", "maxValue": 4 } }
   ],
-  "sameAs": ["https://www.booking.com/hotel/in/whispering-willows.html"],
   "potentialAction": {
     "@type": "ReserveAction",
     "target": { "@type": "EntryPoint", "urlTemplate": "https://wa.me/918514005000", "actionPlatform": ["https://schema.org/DesktopWebPlatform", "https://schema.org/MobileWebPlatform"] }
@@ -334,13 +332,12 @@ blockquote { margin: 0; }
 .w3d { position: absolute; inset: 0; background: #2a241e center / cover no-repeat; }
 .w3d canvas { display: block; width: 100%; height: 100%; opacity: 0; transition: opacity 700ms var(--ease-out); }
 .w3d.live canvas { opacity: 1; }
-.credits { margin-top: 10px; max-width: 70rem; opacity: 0.85; }
-.credits a { color: inherit; }
 @media (prefers-reduced-motion: reduce) { .w3d canvas { transition: none; } }
 .herd-band::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
   background: linear-gradient(var(--stone) 0%, rgb(222 211 193 / 0) 14%, rgb(46 38 32 / 0) 52%, rgb(46 38 32 / 0.7) 84%, var(--dusk) 100%); }
 .herd-caption { position: absolute; left: 0; right: 0; bottom: clamp(24px, 5vw, 64px); z-index: 2; display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; }
-.herd-note { margin: 0; max-width: 30rem; padding: 14px 18px; border-radius: 16px; font-family: var(--f-display); font-size: clamp(1.05rem, 1.6vw, 1.3rem); line-height: 1.35; }
+.herd-note { margin: 0; max-width: 26rem; padding: 10px 14px; border-radius: 14px; font-family: var(--f-display); font-size: clamp(0.95rem, 1.3vw, 1.1rem); line-height: 1.4; color: rgb(244 240 230 / 0.94); }
+.herd-note.glass { background: rgb(236 230 216 / 0.1); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); border-color: rgb(236 230 216 / 0.14); box-shadow: none; }
 
 /* wildlife */
 .wild { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(28px, 4vw, 64px); }
@@ -349,8 +346,7 @@ blockquote { margin: 0; }
 .reel { position: relative; margin: 0; isolation: isolate; border-radius: var(--r-lg); overflow: hidden; background: #1B1612; aspect-ratio: 4 / 3; }
 .reel--lead { grid-column: 1 / -1; aspect-ratio: 16 / 10; }
 .reel--drop { margin-top: 28px; }
-.reel figcaption { position: absolute; left: 10px; bottom: 10px; margin: 0; max-width: calc(100% - 70px); font-size: 0.85rem; padding: 6px 11px; border-radius: 999px; background: rgb(15 24 20 / 0.8); color: var(--moon); }
-.reel-credit { grid-column: 1 / -1; margin: 4px 0 0; font-size: 0.85rem; }
+.reel figcaption { position: absolute; left: 10px; bottom: 10px; margin: 0; max-width: calc(100% - 20px); font-size: 0.78rem; font-weight: 400; letter-spacing: 0.01em; padding: 4px 10px; border-radius: 999px; background: rgb(15 24 20 / 0.42); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); color: rgb(244 240 230 / 0.92); }
 /* wildlife photos: a slow drift, like a camera breathing, and a few motes of light */
 .reel--photo .drift { position: absolute; inset: 0; overflow: hidden; }
 .reel--photo img { display: block; width: 100%; height: 100%; object-fit: cover; transform-origin: var(--o, 50% 55%);
@@ -360,17 +356,8 @@ blockquote { margin: 0; }
 .motes i { position: absolute; left: var(--l); top: var(--t); width: var(--s); height: var(--s); border-radius: 50%; opacity: 0;
   background: radial-gradient(circle, rgb(255 240 205 / 0.95), rgb(255 240 205 / 0) 70%); animation: mote var(--md) linear var(--mdl) infinite; }
 @keyframes mote { 0% { opacity: 0; transform: translate3d(0, 0, 0); } 25% { opacity: 0.55; } 75% { opacity: 0.4; } 100% { opacity: 0; transform: translate3d(var(--dx), -46px, 0); } }
-.reel--photo.is-paused img, .reel--photo.is-paused .motes i, .reel--photo.is-off img, .reel--photo.is-off .motes i { animation-play-state: paused; }
-@media (prefers-reduced-motion: reduce) { .reel--photo img { animation: none; transform: scale(1.02); } .motes, .reel--photo .vid-toggle { display: none; } }
-.vid-toggle { all: unset; box-sizing: border-box; position: absolute; right: 10px; bottom: 6px; z-index: 2; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; cursor: pointer; color: var(--moon); background: rgb(15 24 20 / 0.72); border: 1px solid rgb(236 230 216 / 0.3); transition: transform 160ms var(--ease-out), background-color 200ms ease; }
-.herd-caption .vid-toggle { position: static; flex: none; }
-.vid-toggle[hidden] { display: none; }
-.vid-toggle:active { transform: scale(0.95); }
-.vid-toggle:focus-visible { outline: 2px solid var(--moon); outline-offset: 2px; }
-.vid-toggle svg { width: 18px; height: 18px; }
-.vid-toggle .i-play, .vid-toggle[aria-pressed="true"] .i-pause { display: none; }
-.vid-toggle[aria-pressed="true"] .i-play { display: block; }
-@media (hover: hover) and (pointer: fine) { .vid-toggle:hover { background: rgb(15 24 20 / 0.9); } }
+.reel--photo.is-off img, .reel--photo.is-off .motes i { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .reel--photo img { animation: none; transform: scale(1.02); } .motes { display: none; } }
 .species { list-style: none; padding: 0; margin: 8px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 24px; }
 .species li { display: grid; padding-top: 12px; border-top: 1px solid rgb(236 230 216 / 0.16); }
 .species b { font-weight: 500; }
@@ -440,9 +427,6 @@ dialog.lb[open] { animation: lbIn 240ms var(--ease-out); }
 @keyframes glow { 0%, 100% { opacity: 0; transform: translate(0, 0); } 45% { opacity: 0.85; } 60% { opacity: 0.85; transform: translate(14px, -10px); } }
 .enquire-grid { position: relative; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(28px, 4vw, 56px); align-items: start; }
 .enquire-copy { grid-column: 1 / span 5; display: grid; gap: 24px; }
-.contact-lines { display: grid; gap: 12px; }
-.contact-line { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
-.contact-line .num { font-family: var(--f-display); font-size: 1.55rem; font-variant-numeric: tabular-nums; user-select: all; }
 .copy-btn { all: unset; cursor: pointer; font-size: 0.88rem; padding: 8px 12px; min-height: 28px; border-radius: 999px; border: 1px solid rgb(236 230 216 / 0.3); transition: background-color 200ms ease; }
 .copy-btn:focus-visible { outline: 2px solid var(--moon); outline-offset: 2px; }
 @media (hover: hover) and (pointer: fine) { .copy-btn:hover { background: rgb(236 230 216 / 0.1); } }
@@ -468,12 +452,17 @@ dialog.lb[open] { animation: lbIn 240ms var(--ease-out); }
 
 /* footer */
 .foot { background: var(--night); color: var(--lichen); padding-block: 56px calc(56px + var(--barh, 0px)); border-top: 1px solid rgb(236 230 216 / 0.08); }
-.foot-grid { display: grid; grid-template-columns: auto 1fr auto; gap: 28px 48px; align-items: start; }
-.foot img { width: 150px; }
-.foot ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px 22px; }
+.foot-grid { display: grid; grid-template-columns: auto 1fr auto; gap: 24px 48px; align-items: center; }
+.foot-address { margin: 0; max-width: 34ch; line-height: 1.55; }
+.foot img { width: 150px; display: block; }
+.foot ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 22px; }
 .foot a { color: var(--moon); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
 @media (hover: hover) and (pointer: fine) { .foot a:hover { text-decoration: underline; } }
-@media (max-width: 760px) { .foot-grid { grid-template-columns: 1fr; } }
+@media (max-width: 760px) { .foot-grid { grid-template-columns: 1fr; align-items: start; } .foot ul { justify-content: flex-start; } }
+.foot-base { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 24px; margin-top: 32px; padding-top: 20px; border-top: 1px solid rgb(236 230 216 / 0.08); }
+.foot-base p { margin: 0; }
+.made-by { font-size: 0.74rem; letter-spacing: 0.04em; opacity: 0.75; }
+.made-by a { min-height: 0; color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 
 /* time-of-day dial (signature) */
 .dial {
@@ -492,6 +481,8 @@ dialog.lb[open] { animation: lbIn 240ms var(--ease-out); }
 .dial-text { display: grid; line-height: 1.2; min-width: 9.5rem; }
 .dial-text time { font-family: var(--f-display); font-size: 1.1rem; font-variant-numeric: tabular-nums; }
 .dial-text span { font-size: 0.8rem; color: var(--lichen); }
+.dial { transition: opacity 200ms var(--ease-out); }
+.dial.is-away { opacity: 0; }
 @media (max-width: 900px) { .dial { display: none; } }
 
 /* mobile booking bar */
@@ -563,7 +554,6 @@ dialog.lb[open] { animation: lbIn 240ms var(--ease-out); }
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z"/></svg>
           Enquire on WhatsApp
         </a>
-        <a class="btn btn-glass" href="tel:+918514005000">Call +91 85140 05000</a>
       </div>
       <p class="hero-meta"><span>Ruby Estate, Cheenakolly</span><span>Mudumalai, The Nilgiris</span></p>
     </div>
@@ -675,10 +665,9 @@ dialog.lb[open] { animation: lbIn 240ms var(--ease-out); }
 </section>
 
 <section class="herd-band" aria-label="Wild elephants of the Nilgiri forests" data-time="18:10" data-note="The herd heads for water">
-  <div class="w3d" data-scene="herd" role="img" aria-label="Illustrative 3D animation: two elephants and a calf walk through misty forest at dusk while crows fly overhead" style="background-image: url(img/3d/herd.jpg)"></div>
+  <div class="w3d" data-scene="herd" role="img" aria-label="Illustrative 3D animation: a tusker, a cow and her calf walk through misty forest at dusk while another cow grazes and crows fly overhead" style="background-image: url(img/3d/herd.jpg)"></div>
   <div class="wrap herd-caption">
     <p class="herd-note glass">Wild Asian elephants move through these forests. Mudumalai is one of the best places in India to see them.</p>
-    <button type="button" class="vid-toggle" hidden aria-pressed="false" aria-label="Pause the elephant herd animation"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" fill="currentColor" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="i-play" fill="currentColor" d="M8 5.5v13l10.5-6.5z"/></svg></button>
   </div>
 </section>
 
@@ -702,21 +691,17 @@ dialog.lb[open] { animation: lbIn 240ms var(--ease-out); }
         <div class="drift"><img src="img/wild/tiger-900.jpg" srcset="img/wild/tiger-900.jpg 900w, img/wild/tiger.jpg 1600w" sizes="(max-width: 900px) 92vw, 600px" alt="A wild tigress resting on a forest clearing at Kabini, looking straight at the camera" width="1600" height="1001" loading="lazy" decoding="async"></div>
         <span class="motes" aria-hidden="true"><i style="--l:38%;--t:72%;--s:5px;--md:13s;--mdl:-5s;--dx:12px"></i><i style="--l:88%;--t:72%;--s:3px;--md:11s;--mdl:-14s;--dx:12px"></i><i style="--l:41%;--t:70%;--s:3px;--md:14s;--mdl:-11s;--dx:12px"></i><i style="--l:77%;--t:70%;--s:4px;--md:17s;--mdl:-10s;--dx:-9px"></i><i style="--l:37%;--t:75%;--s:3px;--md:17s;--mdl:-11s;--dx:-18px"></i><i style="--l:16%;--t:45%;--s:5px;--md:11s;--mdl:-4s;--dx:-17px"></i></span>
         <figcaption>Tigress at Kabini, next to Mudumalai</figcaption>
-        <button type="button" class="vid-toggle" hidden aria-pressed="false" aria-label="Pause the tiger photo motion"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" fill="currentColor" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="i-play" fill="currentColor" d="M8 5.5v13l10.5-6.5z"/></svg></button>
       </figure>
       <figure class="reel  reel--photo rv-img" style="--o:45% 58%;--x1:1%;--y1:-1%;--d:24s;--delay:-7s">
         <div class="drift"><img src="img/wild/elephant-640.jpg" srcset="img/wild/elephant-640.jpg 640w, img/wild/elephant.jpg 1200w" sizes="(max-width: 900px) 46vw, 300px" alt="A wild elephant and her small calf walking through green forest in Mudumalai" width="1200" height="900" loading="lazy" decoding="async"></div>
         <span class="motes" aria-hidden="true"><i style="--l:87%;--t:51%;--s:5px;--md:16s;--mdl:-12s;--dx:15px"></i><i style="--l:11%;--t:64%;--s:3px;--md:11s;--mdl:-14s;--dx:-8px"></i><i style="--l:22%;--t:58%;--s:4px;--md:14s;--mdl:-6s;--dx:16px"></i><i style="--l:21%;--t:71%;--s:3px;--md:11s;--mdl:-11s;--dx:-5px"></i><i style="--l:60%;--t:52%;--s:3px;--md:17s;--mdl:-2s;--dx:-14px"></i><i style="--l:25%;--t:74%;--s:5px;--md:18s;--mdl:-2s;--dx:-10px"></i></span>
         <figcaption>Calf, Mudumalai</figcaption>
-        <button type="button" class="vid-toggle" hidden aria-pressed="false" aria-label="Pause the elephant photo motion"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" fill="currentColor" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="i-play" fill="currentColor" d="M8 5.5v13l10.5-6.5z"/></svg></button>
       </figure>
       <figure class="reel reel--drop reel--photo rv-img" style="--o:34% 55%;--x1:-1%;--y1:0.6%;--d:26s;--delay:-13s">
         <div class="drift"><img src="img/wild/gaur-640.jpg" srcset="img/wild/gaur-640.jpg 640w, img/wild/gaur.jpg 1200w" sizes="(max-width: 900px) 46vw, 300px" alt="A gaur bull with curved horns standing in forest undergrowth at Kabini" width="1200" height="900" loading="lazy" decoding="async"></div>
         <span class="motes" aria-hidden="true"><i style="--l:37%;--t:58%;--s:4px;--md:13s;--mdl:-3s;--dx:-16px"></i><i style="--l:18%;--t:43%;--s:3px;--md:14s;--mdl:-6s;--dx:-17px"></i><i style="--l:66%;--t:66%;--s:4px;--md:17s;--mdl:-7s;--dx:18px"></i><i style="--l:32%;--t:60%;--s:3px;--md:18s;--mdl:-3s;--dx:-17px"></i><i style="--l:42%;--t:68%;--s:4px;--md:18s;--mdl:-14s;--dx:6px"></i><i style="--l:22%;--t:77%;--s:4px;--md:12s;--mdl:-13s;--dx:-14px"></i></span>
         <figcaption>Gaur bull, Kabini</figcaption>
-        <button type="button" class="vid-toggle" hidden aria-pressed="false" aria-label="Pause the gaur photo motion"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" fill="currentColor" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="i-play" fill="currentColor" d="M8 5.5v13l10.5-6.5z"/></svg></button>
       </figure>
-      <p class="reel-credit muted">Photographed in the wild around the Nilgiri Biosphere Reserve. Photographers credited at the foot of the page.</p>
     </div>
   </div>
 </section>
@@ -770,7 +755,6 @@ dialog.lb[open] { animation: lbIn 240ms var(--ease-out); }
       <div class="review-side">
         <blockquote class="rv"><p>&ldquo;Good location and very helpful staff. Surely worth the visit during the rainy season.&rdquo;</p><cite>Sweta Bhatt</cite></blockquote>
         <blockquote class="rv"><p>&ldquo;Watching birds and coffee estates around. The hosts are very friendly.&rdquo;</p><cite>Raunak Sachdev</cite></blockquote>
-        <a class="stay-link rv" href="https://www.booking.com/hotel/in/whispering-willows.html" target="_blank" rel="noopener">Read more reviews on Booking.com</a>
       </div>
     </div>
   </div>
@@ -784,13 +768,6 @@ dialog.lb[open] { animation: lbIn 240ms var(--ease-out); }
     <div class="enquire-copy">
       <h2 id="h-enquire">Plan your stay</h2>
       <p class="lede">Tell us your dates and who's coming. We reply on WhatsApp with availability, rates and the map pin. Booking direct means you talk to the people who'll be hosting you.</p>
-      <div class="contact-lines">
-        <div class="contact-line"><span class="num">+91 85140 05000</span><button type="button" class="copy-btn" data-copy="+91 85140 05000">Copy number</button></div>
-        <div class="contact-line">
-          <a class="btn btn-glass" href="tel:+918514005000">Call us</a>
-          <a class="btn btn-glass" href="https://www.booking.com/hotel/in/whispering-willows.html" target="_blank" rel="noopener">Book on Booking.com</a>
-        </div>
-      </div>
     </div>
     <form class="form glass" id="enquiryForm" novalidate>
       <h3>Enquire on WhatsApp</h3>
@@ -822,10 +799,7 @@ dialog.lb[open] { animation: lbIn 240ms var(--ease-out); }
 <footer class="foot">
   <div class="wrap foot-grid">
     <img src="img/logo-white.png" alt="Whispering Willows" width="150" height="109" loading="lazy">
-    <div>
-      <p>Ruby Estate, Mannuvayal, Cheenakolly, Mudumalai, Tamil Nadu 643211</p>
-      <p>Bookings: +91 85140 05000</p>
-    </div>
+    <p class="foot-address">Ruby Estate, Mannuvayal, Cheenakolly, Mudumalai, Tamil Nadu 643211</p>
     <ul>
       <li><a href="#stays">Stays</a></li>
       <li><a href="#estate">Estate</a></li>
@@ -834,8 +808,10 @@ dialog.lb[open] { animation: lbIn 240ms var(--ease-out); }
       <li><a href="#enquire">Enquire</a></li>
     </ul>
   </div>
-  <div class="wrap"><p class="small" style="margin-top: 28px;">&copy; 2026 Whispering Willows. All rights reserved.</p>
-  <p class="small credits">Wildlife photographs, cropped and resized by Whispering Willows: <a href="https://commons.wikimedia.org/wiki/File:Royal_Bengal_Tiger_Kabini.jpg" rel="noopener">tigress at Kabini</a> by Rohit Varma (<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener license">CC BY-SA 4.0</a>); <a href="https://commons.wikimedia.org/wiki/File:ELEPHANT_IN_MUDUMALAI.jpg" rel="noopener">elephant and calf in Mudumalai</a> by Mitali Banerji (<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener license">CC BY-SA 4.0</a>); our adapted copies of these two are shared under the same licence; <a href="https://commons.wikimedia.org/wiki/File:An_immense_powerful_beast_(52077241519).jpg" rel="noopener">gaur bull at Kabini</a> by Kandukuru Nagarjun (<a href="https://creativecommons.org/licenses/by/2.0/" rel="noopener license">CC BY 2.0</a>), all via Wikimedia Commons. 3D models in the elephant band under Creative Commons, compressed, recoloured and re-timed by Whispering Willows: <a href="https://github.com/animalanimator/african-elephant-rig-blender" rel="noopener">African Elephant Bull 3D model</a> by <a href="https://animalanimator.com" rel="noopener">AnimalAnimator.com</a> (<a href="https://animalanimator.com/the-ultimate-african-elephant-for-animal-animators/" rel="noopener">elephant guide</a>), licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener license">CC BY 4.0</a>, reshaped by us as Asian elephants with smaller ears and, for cows and calves, shortened tusks; <a href="https://sketchfab.com/models/d5a9b0df4da3493688b63ce42c8a83e2" rel="noopener">&ldquo;Crow&rdquo; by Alexei Ostapenko</a> (<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener license">CC BY 4.0</a>). Ferns, shrubs, mossy rocks and forest light from <a href="https://polyhaven.com" rel="noopener">Poly Haven</a> (<a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noopener">CC0</a>).</p></div>
+  <div class="wrap"><div class="foot-base">
+    <p class="small">&copy; 2026 Whispering Willows. All rights reserved.</p>
+    <p class="made-by">Website by <a href="https://www.dranzo.com/" target="_blank" rel="noopener">Dranzo</a></p>
+  </div></div>
 </footer>
 
 <div class="dial glass" aria-hidden="true">
@@ -844,8 +820,7 @@ dialog.lb[open] { animation: lbIn 240ms var(--ease-out); }
 </div>
 
 <div class="bar glass">
-  <a class="btn btn-book" href="https://wa.me/918514005000?text=Hello%20Whispering%20Willows%2C%20I%27d%20like%20to%20enquire%20about%20a%20stay." target="_blank" rel="noopener">WhatsApp</a>
-  <a class="btn btn-glass" href="tel:+918514005000">Call</a>
+  <a class="btn btn-book" href="https://wa.me/918514005000?text=Hello%20Whispering%20Willows%2C%20I%27d%20like%20to%20enquire%20about%20a%20stay." target="_blank" rel="noopener">Enquire on WhatsApp</a>
 </div>
 
 <dialog class="lb" id="lightbox" aria-label="Photo viewer">
@@ -901,6 +876,8 @@ dialog.lb[open] { animation: lbIn 240ms var(--ease-out); }
       });
     }, { rootMargin: '-45% 0px -50% 0px' });
     chapters.forEach(function (c) { cio.observe(c); });
+    var dial = document.querySelector('.dial'), foot = document.querySelector('.foot');
+    if (dial && foot) new IntersectionObserver(function (es) { dial.classList.toggle('is-away', es[0].isIntersecting); }).observe(foot);
 
     /* ---- reveals: only for content that starts below the fold ---- */
     var vh = window.innerHeight;
@@ -981,17 +958,8 @@ dialog.lb[open] { animation: lbIn 240ms var(--ease-out); }
   lb.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'ArrowRight') show(cur + 1); });
   lb.addEventListener('close', function () { if (opener) opener.focus(); });
 
-  /* wildlife photo reels: pause button, and no animating while off screen */
+  /* wildlife photo reels: no animating while off screen */
   var reels = Array.prototype.slice.call(document.querySelectorAll('.reel--photo'));
-  reels.forEach(function (r) {
-    var btn = r.querySelector('.vid-toggle'); if (!btn) return;
-    btn.hidden = false;
-    btn.addEventListener('click', function () {
-      var paused = r.classList.toggle('is-paused');
-      btn.setAttribute('aria-pressed', paused ? 'true' : 'false');
-      btn.setAttribute('aria-label', btn.getAttribute('aria-label').replace(/^(Pause|Play)/, paused ? 'Play' : 'Pause'));
-    });
-  });
   if ('IntersectionObserver' in window) {
     var off = new IntersectionObserver(function (es) { es.forEach(function (e) { e.target.classList.toggle('is-off', !e.isIntersecting); }); });
     reels.forEach(function (r) { off.observe(r); });
@@ -1449,13 +1417,13 @@ function renderer() {
   R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap; R.setPixelRatio(1); R.setScissorTest(true);
   R.domElement.addEventListener('webglcontextlost', e => {
     e.preventDefault();
-    hosts.forEach(S => { S.ready = false; S.el.classList.remove('live'); if (S.btn) S.btn.hidden = true; });
+    hosts.forEach(S => { S.ready = false; S.el.classList.remove('live'); });
   });
   R.domElement.addEventListener('webglcontextrestored', async () => {
     try {
       await makeEnv(); bufW = bufH = 0;
       for (const S of hosts) {
-        if (S.cv) { S.scene.environment = envTex; S.ready = true; if (S.btn) S.btn.hidden = false; resize(S); S.el.classList.add('live'); }
+        if (S.cv) { S.scene.environment = envTex; S.ready = true; resize(S); S.el.classList.add('live'); }
         else if (S.built) { S.built = false; build(S); }
       }
       kick();
@@ -1463,23 +1431,12 @@ function renderer() {
   });
   return R;
 }
+/* the scene plays on its own; visitors who ask their device for reduced motion keep the still image */
 function makeHost(el) {
-  const kind = el.dataset.scene, box = el.closest('.reel, .herd-band');
-  const btn = box && box.querySelector('.vid-toggle');
-  const S = { el, kind, btn, scene: new THREE.Scene(), camera: new THREE.PerspectiveCamera(35, 1.6, 0.03, 400), mixers: [], t: 0,
+  const S = { el, kind: el.dataset.scene, scene: new THREE.Scene(), camera: new THREE.PerspectiveCamera(35, 1.6, 0.03, 400), mixers: [], t: 0,
     paused: reduce, vis: false, ready: false, built: false, q: 1, dpr: 1, dw: 0, dh: 0 };
   hosts.push(S);
-  if (btn) {
-    setBtn(S);
-    /* with reduced motion nothing loads until the visitor asks for it */
-    btn.addEventListener('click', () => { S.paused = !S.paused; setBtn(S); if (!S.paused) { build(S); kick(); } });
-  }
   return S;
-}
-function setBtn(S) {
-  if (!S.btn) return;
-  S.btn.setAttribute('aria-pressed', S.paused ? 'true' : 'false');
-  S.btn.setAttribute('aria-label', S.btn.getAttribute('aria-label').replace(/^(Pause|Play)/, S.paused ? 'Play' : 'Pause'));
 }
 let queue = Promise.resolve();
 function build(S) { if (S.built) return; S.built = true; queue = queue.then(() => buildNow(S)); }
@@ -1506,7 +1463,6 @@ async function buildNow(S) {
   } catch (err) {
     console.warn('3D scene unavailable, keeping the still image', err);
     S.built = false;
-    if (S.btn) S.btn.hidden = true;
   }
 }
 function resize(S) {
@@ -1559,7 +1515,6 @@ if (els.length) {
   const ok = !!(window.WebGL2RenderingContext || window.WebGLRenderingContext);
   const list = els.map(makeHost);
   if (ok) {
-    list.forEach(S => { if (S.btn) S.btn.hidden = false; });   // buttons only appear once the 3D code is here
     if (!reduce) {
       const near = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { near.unobserve(e.target); build(list[els.indexOf(e.target)]); } }), { rootMargin: '1400px 0px' });
       els.forEach(el => near.observe(el));

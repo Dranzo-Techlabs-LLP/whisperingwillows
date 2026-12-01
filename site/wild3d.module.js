@@ -315,13 +315,13 @@ function renderer() {
   R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap; R.setPixelRatio(1); R.setScissorTest(true);
   R.domElement.addEventListener('webglcontextlost', e => {
     e.preventDefault();
-    hosts.forEach(S => { S.ready = false; S.el.classList.remove('live'); if (S.btn) S.btn.hidden = true; });
+    hosts.forEach(S => { S.ready = false; S.el.classList.remove('live'); });
   });
   R.domElement.addEventListener('webglcontextrestored', async () => {
     try {
       await makeEnv(); bufW = bufH = 0;
       for (const S of hosts) {
-        if (S.cv) { S.scene.environment = envTex; S.ready = true; if (S.btn) S.btn.hidden = false; resize(S); S.el.classList.add('live'); }
+        if (S.cv) { S.scene.environment = envTex; S.ready = true; resize(S); S.el.classList.add('live'); }
         else if (S.built) { S.built = false; build(S); }
       }
       kick();
@@ -329,23 +329,12 @@ function renderer() {
   });
   return R;
 }
+/* the scene plays on its own; visitors who ask their device for reduced motion keep the still image */
 function makeHost(el) {
-  const kind = el.dataset.scene, box = el.closest('.reel, .herd-band');
-  const btn = box && box.querySelector('.vid-toggle');
-  const S = { el, kind, btn, scene: new THREE.Scene(), camera: new THREE.PerspectiveCamera(35, 1.6, 0.03, 400), mixers: [], t: 0,
+  const S = { el, kind: el.dataset.scene, scene: new THREE.Scene(), camera: new THREE.PerspectiveCamera(35, 1.6, 0.03, 400), mixers: [], t: 0,
     paused: reduce, vis: false, ready: false, built: false, q: 1, dpr: 1, dw: 0, dh: 0 };
   hosts.push(S);
-  if (btn) {
-    setBtn(S);
-    /* with reduced motion nothing loads until the visitor asks for it */
-    btn.addEventListener('click', () => { S.paused = !S.paused; setBtn(S); if (!S.paused) { build(S); kick(); } });
-  }
   return S;
-}
-function setBtn(S) {
-  if (!S.btn) return;
-  S.btn.setAttribute('aria-pressed', S.paused ? 'true' : 'false');
-  S.btn.setAttribute('aria-label', S.btn.getAttribute('aria-label').replace(/^(Pause|Play)/, S.paused ? 'Play' : 'Pause'));
 }
 let queue = Promise.resolve();
 function build(S) { if (S.built) return; S.built = true; queue = queue.then(() => buildNow(S)); }
@@ -372,7 +361,6 @@ async function buildNow(S) {
   } catch (err) {
     console.warn('3D scene unavailable, keeping the still image', err);
     S.built = false;
-    if (S.btn) S.btn.hidden = true;
   }
 }
 function resize(S) {
@@ -425,7 +413,6 @@ if (els.length) {
   const ok = !!(window.WebGL2RenderingContext || window.WebGLRenderingContext);
   const list = els.map(makeHost);
   if (ok) {
-    list.forEach(S => { if (S.btn) S.btn.hidden = false; });   // buttons only appear once the 3D code is here
     if (!reduce) {
       const near = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { near.unobserve(e.target); build(list[els.indexOf(e.target)]); } }), { rootMargin: '1400px 0px' });
       els.forEach(el => near.observe(el));
