@@ -1,0 +1,13 @@
+# media and 3D files are binary: never convert line endings
+*.jpg binary
+*.png binary
+*.glb binary
+*.hdr binary
+
+# files read by the Linux web server keep Linux line endings
+.htaccess text eol=lf
+*.yml text eol=lf
+*.html text eol=lf
+*.js text eol=lf
+*.py text eol=lf
+*.md text eol=lf

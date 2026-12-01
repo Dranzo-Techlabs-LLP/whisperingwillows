@@ -1,0 +1,1589 @@
+<title>Whispering Willows</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Estate resort at Cheenakolly, Mudumalai, Nilgiris: luxury tents, a suite and family rooms among plantations by the tiger reserve. Enquire on WhatsApp.">
+<link rel="canonical" href="https://whisperingwillows.in/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Whispering Willows">
+<meta property="og:title" content="Whispering Willows, a jungle estate stay in Mudumalai">
+<meta property="og:description" content="Luxury tents, suites and family rooms on a plantation estate at the edge of Mudumalai Tiger Reserve, Nilgiris.">
+<meta property="og:image" content="https://whisperingwillows.in/img/whispering-willows-estate-golden-hour.jpg">
+<meta property="og:url" content="https://whisperingwillows.in/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="geo.region" content="IN-TN">
+<meta name="geo.placename" content="Mudumalai, The Nilgiris">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Resort",
+  "@id": "https://whisperingwillows.in/#resort",
+  "name": "Whispering Willows",
+  "url": "https://whisperingwillows.in/",
+  "description": "A small estate resort among plantations at Cheenakolly, on the edge of Mudumalai Tiger Reserve in the Nilgiris, with luxury tents, a deluxe suite, superior and family rooms, an open deck and a fishing pond.",
+  "logo": "https://whisperingwillows.in/img/logo.png",
+  "image": [
+    "https://whisperingwillows.in/img/whispering-willows-estate-golden-hour.jpg",
+    "https://whisperingwillows.in/img/whispering-willows-luxury-tent.jpg",
+    "https://whisperingwillows.in/img/whispering-willows-deck-view.jpg",
+    "https://whisperingwillows.in/img/whispering-willows-deluxe-suite.jpg"
+  ],
+  "telephone": "+91-8514005000",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Ruby Estate, Mannuvayal, Cheenakolly",
+    "addressLocality": "Mudumalai",
+    "addressRegion": "Tamil Nadu",
+    "postalCode": "643211",
+    "addressCountry": "IN"
+  },
+  "containedInPlace": { "@type": "Place", "name": "The Nilgiris, Tamil Nadu" },
+  "amenityFeature": [
+    { "@type": "LocationFeatureSpecification", "name": "Ensuite bathrooms", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Open deck with hill views", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Fishing pond on the estate", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Plantation walks", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Home-style meals", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Free parking on site", "value": true }
+  ],
+  "containsPlace": [
+    { "@type": "Accommodation", "name": "Luxury Tent", "description": "Furnished tent on a timber floor with modern amenities." },
+    { "@type": "Suite", "name": "Deluxe Suite", "description": "Spacious suite with an additional living room and a sit-out." },
+    { "@type": "HotelRoom", "name": "Superior Room", "description": "Spacious, well-lit room with rustic wooden furniture and an ensuite bathroom." },
+    { "@type": "HotelRoom", "name": "Family Room", "description": "Four-bed room for families with an ensuite bathroom.", "occupancy": { "@type": "QuantitativeValue", "maxValue": 4 } }
+  ],
+  "sameAs": ["https://www.booking.com/hotel/in/whispering-willows.html"],
+  "potentialAction": {
+    "@type": "ReserveAction",
+    "target": { "@type": "EntryPoint", "urlTemplate": "https://wa.me/918514005000", "actionPlatform": ["https://schema.org/DesktopWebPlatform", "https://schema.org/MobileWebPlatform"] }
+  }
+}
+</script>
+<!-- CONFIRM before launch: add "geo" (latitude/longitude), "priceRange", "checkinTime"/"checkoutTime" and "email" once the owners confirm them. -->
+<!-- /head -->
+<style>
+/* Layout: the page walks one day on the estate. Light morning chapters on asymmetric 12-col bands, a sunset ridge, then dusk and night chapters ending at the enquiry form. */
+:root {
+  /* Theme "Nilgiri Mist": sky colours by time of day */
+  --mist: #E2E8E0;     /* dawn mist over the ridges */
+  --day: #EDEFE8;      /* midday light under shade trees */
+  --stone: #DED3C1;    /* warm stone, late afternoon */
+  --ember: #D9A26A;    /* sunset over the hills */
+  --dusk: #2E2620;     /* bark at dusk */
+  --night: #0F1814;    /* canopy at night */
+  /* ink */
+  --ink: #18231C;      /* forest ink on light */
+  --moss: #3D5644;     /* secondary text on light */
+  --bark: #6A5240;
+  --moon: #ECE6D8;     /* text on dark */
+  --lichen: #AFC0AD;   /* secondary text on dark */
+  --curtain: #A3302A;  /* the tent-curtain red, used for booking actions only */
+  --curtain-hi: #BC4036;
+
+  --f-display: "Newsreader", Georgia, "Times New Roman", serif;
+  --f-body: "Hanken Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --gutter: clamp(16px, 4.5vw, 64px);
+  --maxw: 1240px;
+  --r-lg: 22px;
+  --r-sm: 10px;
+  color-scheme: light;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--night);
+  color: var(--ink);
+  font-family: var(--f-body);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+body::before {
+  content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px);
+  z-index: 60; background: var(--night);
+}
+img { max-width: 100%; display: block; height: auto; }
+a { color: inherit; }
+::selection { background: var(--curtain); color: #fff; }
+:focus-visible { outline: 2px solid var(--focus, var(--curtain)); outline-offset: 3px; border-radius: 6px; }
+
+.skip { position: absolute; left: 12px; top: -60px; z-index: 100; background: var(--moon); color: var(--ink); padding: 10px 14px; border-radius: 8px; }
+.skip:focus { top: calc(12px + env(safe-area-inset-top, 0px)); }
+
+.wrap {
+  max-width: calc(var(--maxw) + 2 * var(--gutter));
+  margin-inline: auto;
+  padding-left: max(var(--gutter), env(safe-area-inset-left, 0px));
+  padding-right: max(var(--gutter), env(safe-area-inset-right, 0px));
+}
+
+/* type */
+h1, h2, h3 { font-family: var(--f-display); font-weight: 300; margin: 0; text-wrap: balance; font-optical-sizing: auto; }
+h1 { font-size: clamp(2.7rem, 6.6vw, 5.9rem); line-height: 0.96; letter-spacing: -0.025em; }
+h2 { font-size: clamp(2.1rem, 4.4vw, 3.6rem); line-height: 1.02; letter-spacing: -0.02em; }
+h3 { font-size: clamp(1.45rem, 2.1vw, 1.8rem); line-height: 1.1; letter-spacing: -0.01em; font-weight: 400; }
+p { margin: 0; text-wrap: pretty; }
+.lede { font-size: clamp(1.08rem, 1.4vw, 1.22rem); max-width: 36em; }
+.note { font-family: var(--f-display); font-style: italic; font-weight: 300; font-size: 1.15rem; }
+.small { font-size: 0.92rem; }
+
+/* ---------- liquid glass ---------- */
+.glass {
+  background: color-mix(in srgb, var(--night) 63%, transparent);
+  -webkit-backdrop-filter: blur(26px) saturate(165%);
+  backdrop-filter: blur(26px) saturate(165%);
+  border: 1px solid rgb(236 230 216 / 0.16);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.18), inset 0 -12px 26px rgb(0 0 0 / 0.10), 0 24px 60px -30px rgb(0 0 0 / 0.65);
+  color: var(--moon);
+}
+.glass-light {
+  background: color-mix(in srgb, var(--day) 62%, transparent);
+  -webkit-backdrop-filter: blur(22px) saturate(180%);
+  backdrop-filter: blur(22px) saturate(180%);
+  border: 1px solid rgb(255 255 255 / 0.5);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.7), 0 18px 44px -28px rgb(24 35 28 / 0.55);
+  color: var(--ink);
+}
+@media (prefers-reduced-transparency: reduce) {
+  .glass { background: var(--night); -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .glass-light { background: var(--day); -webkit-backdrop-filter: none; backdrop-filter: none; }
+}
+
+/* ---------- buttons ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.55em;
+  min-height: 48px; padding: 0.8em 1.35em; border-radius: 999px;
+  font: 500 1rem/1.1 var(--f-body); text-decoration: none; cursor: pointer;
+  border: 1px solid transparent;
+  transition: transform 160ms var(--ease-out), background-color 200ms ease, border-color 200ms ease;
+}
+.btn:active { transform: scale(0.97); }
+.btn svg { width: 1.15em; height: 1.15em; flex: none; }
+.btn-book {
+  background: rgb(163 48 42 / 0.88); color: #fff;
+  border-color: rgb(255 210 200 / 0.35);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.28), 0 14px 34px -16px rgb(163 48 42 / 0.9);
+  -webkit-backdrop-filter: blur(14px) saturate(160%); backdrop-filter: blur(14px) saturate(160%);
+}
+.btn-glass {
+  background: rgb(236 230 216 / 0.12); color: var(--moon); border-color: rgb(236 230 216 / 0.32);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.22);
+  -webkit-backdrop-filter: blur(18px) saturate(160%); backdrop-filter: blur(18px) saturate(160%);
+}
+.btn-line { background: transparent; color: var(--ink); border-color: rgb(24 35 28 / 0.28); }
+@media (hover: hover) and (pointer: fine) {
+  .btn-book:hover { background: var(--curtain-hi); }
+  .btn-glass:hover { background: rgb(236 230 216 / 0.2); border-color: rgb(236 230 216 / 0.5); }
+  .btn-line:hover { border-color: var(--ink); background: rgb(24 35 28 / 0.05); }
+}
+
+/* ---------- nav ---------- */
+.nav {
+  position: fixed; z-index: 50; left: 0; right: 0; top: 0;
+  padding-top: calc(env(safe-area-inset-top, 0px) + 12px);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  pointer-events: none;
+}
+.nav-bar {
+  pointer-events: auto;
+  max-width: calc(var(--maxw) + 40px); margin-inline: auto;
+  display: flex; align-items: center; gap: 18px;
+  padding: 5px 8px 5px 16px; border-radius: 999px;
+}
+.nav-logo img { height: 50px; width: auto; }
+.nav-links { display: flex; gap: 4px; margin-left: auto; list-style: none; padding: 0; margin-block: 0; }
+.nav-links a { display: block; padding: 10px 13px; border-radius: 999px; text-decoration: none; font-size: 0.95rem; color: var(--moon); transition: background-color 200ms ease; }
+@media (hover: hover) and (pointer: fine) { .nav-links a:hover { background: rgb(236 230 216 / 0.1); } }
+.nav .btn { min-height: 44px; padding: 0.7em 1.15em; }
+@media (max-width: 900px) { .nav-links { display: none; } .nav .btn { margin-left: auto; } }
+
+/* ---------- hero ---------- */
+.hero { position: relative; min-height: min(92svh, 900px); display: flex; align-items: flex-end; overflow: hidden; background: var(--night); color: var(--moon); --focus: var(--moon); }
+.hero-photo { position: absolute; inset: 0; }
+.hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; transform: scale(1.06); transform-origin: 50% 30%; }
+.hero-photo::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgb(10 16 13 / 0.38) 0%, rgb(10 16 13 / 0.12) 30%, rgb(10 16 13 / 0.32) 58%, rgb(10 16 13 / 0.6) 100%);
+}
+.mist { position: absolute; inset: auto -20% -4% -20%; height: 52%; pointer-events: none; will-change: transform; }
+.mist span { position: absolute; border-radius: 50%; filter: blur(48px); background: radial-gradient(closest-side, rgb(226 232 224 / 0.5), transparent); will-change: transform; }
+.mist span:nth-child(3) { width: 55%; height: 45%; left: 30%; bottom: 22%; animation: drift 120s ease-in-out infinite alternate; opacity: 0.7; }
+.mist span:nth-child(1) { width: 70%; height: 70%; left: 0; bottom: 0; animation: drift 74s ease-in-out infinite alternate; }
+.mist span:nth-child(2) { width: 60%; height: 60%; right: 0; bottom: 14%; animation: drift 96s ease-in-out infinite alternate-reverse; }
+@keyframes drift { from { transform: translateX(-8%); } to { transform: translateX(12%); } }
+.hero-fade { position: absolute; left: 0; right: 0; bottom: -1px; height: 34%; pointer-events: none; background: linear-gradient(180deg, rgb(226 232 224 / 0) 0%, rgb(226 232 224 / 0.18) 38%, rgb(226 232 224 / 0.62) 72%, var(--mist) 100%); }
+.hero-inner { position: relative; z-index: 2; width: 100%; padding-top: 120px; padding-bottom: clamp(96px, 11vw, 170px); }
+.hero-card h1 { font-size: clamp(2.6rem, 5.4vw, 5rem); }
+.hero-card { max-width: 720px; padding: clamp(22px, 3.2vw, 40px); border-radius: var(--r-lg); display: grid; gap: 22px; }
+.hero-card p { color: rgb(236 230 216 / 0.92); }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.hero-meta { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 0.92rem; color: var(--lichen); }
+
+/* load sequence: one orchestrated moment */
+.js .hero-card > * { animation: rise 1100ms var(--ease-out) both; }
+.js .hero-card > *:nth-child(2) { animation-delay: 90ms; }
+.js .hero-card > *:nth-child(3) { animation-delay: 180ms; }
+.js .hero-card > *:nth-child(4) { animation-delay: 260ms; }
+.js .hero-photo img { animation: settle 2400ms var(--ease-out) both; }
+@keyframes rise { from { transform: translateY(18px); opacity: 0.001; } to { transform: none; opacity: 1; } }
+@keyframes settle { from { transform: scale(1.12); } to { transform: scale(1.06); } }
+
+/* ---------- chapters ---------- */
+.chapter { position: relative; padding-block: clamp(72px, 10vw, 140px); }
+.ch-dawn { background: var(--mist); }
+.ch-morning { background: linear-gradient(var(--mist), var(--day) 380px); }
+.ch-noon { background: var(--day); }
+.ch-afternoon { background: linear-gradient(var(--day), var(--stone) 420px); }
+.dark { color: var(--moon); --focus: var(--moon); color-scheme: dark; }
+.dark .muted { color: var(--lichen); }
+.ch-dusk { background: var(--dusk); }
+.ch-evening { background: linear-gradient(var(--dusk), #1B201A 70%, var(--night)); }
+.ch-night { background: var(--night); }
+.muted { color: var(--moss); }
+
+.section-head { display: grid; gap: 18px; margin-bottom: clamp(36px, 5vw, 64px); max-width: 44rem; }
+
+/* intro */
+.intro { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(24px, 3vw, 44px); align-items: end; }
+.intro-text { grid-column: 1 / span 6; display: grid; gap: 26px; align-self: center; }
+.intro-photo { grid-column: 7 / -1; position: relative; }
+.intro-photo figure { margin: 0; }
+.intro-photo .main { border-radius: var(--r-lg); overflow: hidden; aspect-ratio: 4 / 5; }
+.intro-photo .main img { width: 100%; height: 100%; object-fit: cover; }
+.intro-photo .inset { position: absolute; left: -18%; bottom: -10%; width: 46%; border-radius: 14px; overflow: hidden; border: 6px solid var(--mist); box-shadow: 0 20px 50px -26px rgb(24 35 28 / 0.6); }
+figcaption { font-size: 0.88rem; margin-top: 10px; }
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 28px; margin: 6px 0 0; padding: 22px 0 0; border-top: 1px solid rgb(24 35 28 / 0.16); }
+.facts dt { font-family: var(--f-display); font-size: 1.2rem; }
+.facts dd { margin: 2px 0 0; color: var(--moss); font-size: 0.95rem; }
+@media (max-width: 860px) {
+  .intro-text, .intro-photo { grid-column: 1 / -1; }
+  .intro-photo { width: 86%; margin-left: auto; margin-bottom: 40px; }
+  .intro-photo .inset { left: -14%; }
+}
+
+/* stays bento */
+.stays { display: grid; grid-template-columns: 1.3fr 1fr 1fr; grid-template-rows: auto auto; gap: clamp(16px, 2vw, 26px); align-items: start; }
+.stay { position: relative; display: grid; gap: 14px; min-width: 0; }
+.stay-photo { position: relative; border-radius: var(--r-lg); overflow: hidden; }
+.stay-photo img { width: 100%; height: 100%; object-fit: cover; }
+.stay--lead { grid-row: 1 / span 2; }
+.stay--lead .stay-photo { aspect-ratio: 4 / 5.4; }
+.stay--wide { grid-column: 2 / span 2; }
+.stay--wide .stay-photo { aspect-ratio: 16 / 9; }
+.stay--compact .stay-photo { aspect-ratio: 4 / 3; }
+.stay--drop { margin-top: clamp(0px, 5vw, 64px); }
+.stay-card { position: absolute; left: 14px; right: 14px; bottom: 14px; padding: 18px 20px; border-radius: 16px; display: grid; gap: 10px; }
+.stay-body { display: grid; gap: 10px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; margin: 0; }
+.chips li { font-size: 0.82rem; padding: 4px 10px; border-radius: 999px; border: 1px solid currentColor; opacity: 0.85; }
+.stay-link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; justify-self: start; }
+@media (hover: hover) and (pointer: fine) {
+  .stay-photo img { transition: transform 600ms var(--ease-out); }
+  .stay:hover .stay-photo img { transform: scale(1.035); }
+  .stay-link:hover { text-decoration-thickness: 2px; }
+}
+@media (max-width: 960px) {
+  .stays { grid-template-columns: 1fr 1fr; }
+  .stay--lead { grid-row: auto; grid-column: 1 / -1; }
+  .stay--lead .stay-photo { aspect-ratio: 4 / 3; }
+  .stay--wide { grid-column: 1 / -1; }
+  .stay--drop { margin-top: 0; }
+}
+@media (max-width: 600px) {
+  .stays { grid-template-columns: 1fr; }
+  .stay-card { position: static; margin-top: -40px; margin-inline: 10px; }
+}
+
+/* estate */
+.estate { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(24px, 3vw, 48px); }
+.estate-photo { grid-column: 1 / span 7; margin: 0; }
+.estate-photo .frame { border-radius: var(--r-lg); overflow: hidden; aspect-ratio: 3 / 2.3; }
+.estate-photo img { width: 100%; height: 100%; object-fit: cover; }
+.estate-text { grid-column: 8 / -1; display: grid; gap: 22px; align-content: start; padding-top: clamp(0px, 3vw, 40px); }
+.amenities { list-style: none; margin: 0; padding: 0; display: grid; }
+.amenities li { display: grid; grid-template-columns: 9.5rem 1fr; gap: 14px; padding: 13px 0; border-top: 1px solid rgb(24 35 28 / 0.14); }
+.amenities li:last-child { border-bottom: 1px solid rgb(24 35 28 / 0.14); }
+.amenities b { font-family: var(--f-display); font-weight: 400; font-size: 1.12rem; }
+.amenities span { color: var(--moss); font-size: 0.96rem; }
+@media (max-width: 860px) {
+  .estate-photo, .estate-text { grid-column: 1 / -1; }
+  .amenities li { grid-template-columns: 1fr; gap: 2px; }
+}
+
+/* kitchen */
+.kitchen { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(24px, 3vw, 48px); align-items: center; }
+.kitchen-text { grid-column: 2 / span 5; display: grid; gap: 22px; }
+.kitchen-photo { grid-column: 8 / -1; margin: 0; }
+.kitchen-photo .frame { border-radius: 50% 50% var(--r-lg) var(--r-lg) / 38% 38% var(--r-lg) var(--r-lg); overflow: hidden; aspect-ratio: 4 / 4.6; }
+.kitchen-photo img { width: 100%; height: 100%; object-fit: cover; }
+blockquote { margin: 0; }
+.pull { font-family: var(--f-display); font-style: italic; font-weight: 300; font-size: clamp(1.4rem, 2.3vw, 1.9rem); line-height: 1.25; }
+.pull cite { display: block; margin-top: 8px; font: 400 0.9rem var(--f-body); color: var(--moss); }
+@media (max-width: 860px) { .kitchen-text, .kitchen-photo { grid-column: 1 / -1; } .kitchen-photo { max-width: 420px; } }
+
+/* sunset ridge divider */
+.herd-band { position: relative; height: clamp(360px, 64vh, 660px); overflow: hidden; background: var(--dusk); color: var(--moon); --focus: var(--moon); }
+.w3d { position: absolute; inset: 0; background: #2a241e center / cover no-repeat; }
+.w3d canvas { display: block; width: 100%; height: 100%; opacity: 0; transition: opacity 700ms var(--ease-out); }
+.w3d.live canvas { opacity: 1; }
+.credits { margin-top: 10px; max-width: 70rem; opacity: 0.85; }
+.credits a { color: inherit; }
+@media (prefers-reduced-motion: reduce) { .w3d canvas { transition: none; } }
+.herd-band::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: linear-gradient(var(--stone) 0%, rgb(222 211 193 / 0) 14%, rgb(46 38 32 / 0) 52%, rgb(46 38 32 / 0.7) 84%, var(--dusk) 100%); }
+.herd-caption { position: absolute; left: 0; right: 0; bottom: clamp(24px, 5vw, 64px); z-index: 2; display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; }
+.herd-note { margin: 0; max-width: 30rem; padding: 14px 18px; border-radius: 16px; font-family: var(--f-display); font-size: clamp(1.05rem, 1.6vw, 1.3rem); line-height: 1.35; }
+
+/* wildlife */
+.wild { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(28px, 4vw, 64px); }
+.wild-intro { grid-column: 1 / span 5; display: grid; gap: 24px; align-content: start; }
+.wild-reel { grid-column: 7 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; }
+.reel { position: relative; margin: 0; isolation: isolate; border-radius: var(--r-lg); overflow: hidden; background: #1B1612; aspect-ratio: 4 / 3; }
+.reel--lead { grid-column: 1 / -1; aspect-ratio: 16 / 10; }
+.reel--drop { margin-top: 28px; }
+.reel figcaption { position: absolute; left: 10px; bottom: 10px; margin: 0; max-width: calc(100% - 70px); font-size: 0.85rem; padding: 6px 11px; border-radius: 999px; background: rgb(15 24 20 / 0.8); color: var(--moon); }
+.reel-credit { grid-column: 1 / -1; margin: 4px 0 0; font-size: 0.85rem; }
+/* wildlife photos: a slow drift, like a camera breathing, and a few motes of light */
+.reel--photo .drift { position: absolute; inset: 0; overflow: hidden; }
+.reel--photo img { display: block; width: 100%; height: 100%; object-fit: cover; transform-origin: var(--o, 50% 55%);
+  animation: drift var(--d, 26s) cubic-bezier(0.45, 0, 0.55, 1) var(--delay, 0s) infinite alternate both; }
+@keyframes drift { from { transform: scale(1.02) translate3d(0, 0, 0); } to { transform: scale(1.09) translate3d(var(--x1, -1%), var(--y1, -1%), 0); } }
+.motes { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.motes i { position: absolute; left: var(--l); top: var(--t); width: var(--s); height: var(--s); border-radius: 50%; opacity: 0;
+  background: radial-gradient(circle, rgb(255 240 205 / 0.95), rgb(255 240 205 / 0) 70%); animation: mote var(--md) linear var(--mdl) infinite; }
+@keyframes mote { 0% { opacity: 0; transform: translate3d(0, 0, 0); } 25% { opacity: 0.55; } 75% { opacity: 0.4; } 100% { opacity: 0; transform: translate3d(var(--dx), -46px, 0); } }
+.reel--photo.is-paused img, .reel--photo.is-paused .motes i, .reel--photo.is-off img, .reel--photo.is-off .motes i { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .reel--photo img { animation: none; transform: scale(1.02); } .motes, .reel--photo .vid-toggle { display: none; } }
+.vid-toggle { all: unset; box-sizing: border-box; position: absolute; right: 10px; bottom: 6px; z-index: 2; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; cursor: pointer; color: var(--moon); background: rgb(15 24 20 / 0.72); border: 1px solid rgb(236 230 216 / 0.3); transition: transform 160ms var(--ease-out), background-color 200ms ease; }
+.herd-caption .vid-toggle { position: static; flex: none; }
+.vid-toggle[hidden] { display: none; }
+.vid-toggle:active { transform: scale(0.95); }
+.vid-toggle:focus-visible { outline: 2px solid var(--moon); outline-offset: 2px; }
+.vid-toggle svg { width: 18px; height: 18px; }
+.vid-toggle .i-play, .vid-toggle[aria-pressed="true"] .i-pause { display: none; }
+.vid-toggle[aria-pressed="true"] .i-play { display: block; }
+@media (hover: hover) and (pointer: fine) { .vid-toggle:hover { background: rgb(15 24 20 / 0.9); } }
+.species { list-style: none; padding: 0; margin: 8px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 24px; }
+.species li { display: grid; padding-top: 12px; border-top: 1px solid rgb(236 230 216 / 0.16); }
+.species b { font-weight: 500; }
+.species i { font-family: var(--f-display); color: var(--lichen); font-size: 1.02rem; }
+@media (max-width: 900px) { .wild-intro, .wild-reel { grid-column: 1 / -1; } .reel--drop { margin-top: 0; } }
+@media (max-width: 480px) { .reel:not(.reel--lead) figcaption { font-size: 0.75rem; padding: 4px 9px; white-space: nowrap; max-width: calc(100% - 62px); overflow: hidden; text-overflow: ellipsis; } }
+@media (max-aspect-ratio: 1/1) { .w3d[data-scene="herd"] { background-image: url(img/3d/herd-portrait.jpg) !important; } }
+@media (max-width: 480px) { .species { grid-template-columns: 1fr; } }
+
+
+/* gallery */
+.gallery { columns: 3 280px; column-gap: clamp(12px, 1.6vw, 20px); }
+.gallery button { all: unset; display: block; width: 100%; margin-bottom: clamp(12px, 1.6vw, 20px); break-inside: avoid; cursor: zoom-in; border-radius: 14px; overflow: hidden; position: relative; }
+.gallery button:focus-visible { outline: 2px solid var(--moon); outline-offset: 3px; }
+.gallery img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.gallery button:nth-child(4n+1) img { aspect-ratio: 4 / 5; }
+.gallery button:nth-child(4n+3) img { aspect-ratio: 1 / 1; }
+.gallery .cap { background: rgb(15 24 20 / 0.84); color: var(--moon); position: absolute; left: 10px; bottom: 10px; right: 10px; font-size: 0.84rem; padding: 6px 11px; border-radius: 999px; width: max-content; max-width: calc(100% - 20px); opacity: 0; transform: translateY(6px); transition: opacity 200ms ease, transform 250ms var(--ease-out); }
+.gallery button:focus-visible .cap { opacity: 1; transform: none; }
+@media (hover: hover) and (pointer: fine) {
+  .gallery img { transition: transform 600ms var(--ease-out); }
+  .gallery button:hover img { transform: scale(1.03); }
+  .gallery button:hover .cap { opacity: 1; transform: none; }
+}
+@media (hover: none) { .gallery .cap { opacity: 1; transform: none; } }
+
+dialog.lb { padding: 0; border: 0; background: transparent; max-width: min(1100px, 94vw); width: 100%; color: var(--moon); }
+dialog.lb::backdrop { background: rgb(8 12 10 / 0.86); }
+dialog.lb[open] { animation: lbIn 240ms var(--ease-out); }
+@keyframes lbIn { from { opacity: 0; transform: scale(0.96); } to { opacity: 1; transform: none; } }
+.lb-fig { margin: 0; display: grid; gap: 12px; }
+.lb-fig img { width: 100%; max-height: 78vh; object-fit: contain; border-radius: 14px; }
+.lb-bar { display: flex; align-items: center; gap: 10px; }
+.lb-bar figcaption { margin: 0 auto 0 0; font-size: 0.95rem; }
+.icon-btn { all: unset; box-sizing: border-box; display: inline-grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; cursor: pointer; background: rgb(236 230 216 / 0.12); border: 1px solid rgb(236 230 216 / 0.28); transition: transform 160ms var(--ease-out); }
+.icon-btn:active { transform: scale(0.95); }
+.icon-btn:focus-visible { outline: 2px solid var(--moon); outline-offset: 2px; }
+.icon-btn svg { width: 20px; height: 20px; }
+
+/* getting here */
+.reach { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(28px, 4vw, 56px); }
+.reach-addr { grid-column: 1 / span 5; display: grid; gap: 22px; align-content: start; }
+.addr { font-family: var(--f-display); font-size: clamp(1.35rem, 2vw, 1.7rem); line-height: 1.3; font-style: normal; }
+.reach-routes { grid-column: 7 / -1; display: grid; gap: 0; }
+.route { display: grid; grid-template-columns: 8.5rem 1fr; gap: 18px; padding: 18px 0; border-top: 1px solid rgb(236 230 216 / 0.16); }
+.route h3 { font-size: 1.2rem; }
+.route p { color: var(--lichen); }
+.alert { margin-top: 14px; padding: 16px 18px; border-radius: 14px; border: 1px solid rgb(229 190 140 / 0.45); background: rgb(229 190 140 / 0.08); }
+@media (max-width: 900px) { .reach-addr, .reach-routes { grid-column: 1 / -1; } .route { grid-template-columns: 1fr; gap: 4px; } }
+
+/* reviews */
+.reviews { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(24px, 3vw, 44px); align-items: start; }
+.review-lead { grid-column: 1 / span 7; }
+.review-lead p { font-family: var(--f-display); font-weight: 300; font-size: clamp(1.7rem, 3.2vw, 2.7rem); line-height: 1.18; letter-spacing: -0.01em; }
+.review-side { grid-column: 9 / -1; display: grid; gap: 30px; padding-top: 8px; }
+.review-side p { font-family: var(--f-display); font-size: 1.25rem; line-height: 1.35; }
+.reviews cite { display: block; margin-top: 12px; font: 400 0.92rem var(--f-body); font-style: normal; color: var(--lichen); }
+@media (max-width: 860px) { .review-lead, .review-side { grid-column: 1 / -1; } }
+
+/* enquire */
+.enquire { position: relative; overflow: hidden; padding-block: clamp(90px, 12vw, 170px); }
+.enquire-bg { position: absolute; inset: 0; }
+.enquire-bg img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+.enquire-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgb(15 24 20 / 0.88) 0%, rgb(15 24 20 / 0.62) 55%, rgb(15 24 20 / 0.5) 100%), linear-gradient(var(--night), transparent 22%, transparent 80%, var(--night)); }
+.fireflies { position: absolute; inset: 0; pointer-events: none; }
+.fireflies i { position: absolute; width: 4px; height: 4px; border-radius: 50%; background: #F5E6A8; box-shadow: 0 0 10px 3px rgb(245 230 168 / 0.55); opacity: 0; animation: glow 7s ease-in-out infinite; }
+@keyframes glow { 0%, 100% { opacity: 0; transform: translate(0, 0); } 45% { opacity: 0.85; } 60% { opacity: 0.85; transform: translate(14px, -10px); } }
+.enquire-grid { position: relative; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(28px, 4vw, 56px); align-items: start; }
+.enquire-copy { grid-column: 1 / span 5; display: grid; gap: 24px; }
+.contact-lines { display: grid; gap: 12px; }
+.contact-line { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+.contact-line .num { font-family: var(--f-display); font-size: 1.55rem; font-variant-numeric: tabular-nums; user-select: all; }
+.copy-btn { all: unset; cursor: pointer; font-size: 0.88rem; padding: 8px 12px; min-height: 28px; border-radius: 999px; border: 1px solid rgb(236 230 216 / 0.3); transition: background-color 200ms ease; }
+.copy-btn:focus-visible { outline: 2px solid var(--moon); outline-offset: 2px; }
+@media (hover: hover) and (pointer: fine) { .copy-btn:hover { background: rgb(236 230 216 / 0.1); } }
+.form { grid-column: 7 / -1; padding: clamp(22px, 3vw, 36px); border-radius: var(--r-lg); display: grid; gap: 16px; }
+.form h3 { font-size: 1.6rem; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.field { display: grid; gap: 6px; min-width: 0; }
+.field label { font-size: 0.9rem; color: var(--lichen); }
+.field input, .field select, .field textarea {
+  width: 100%; min-height: 48px; padding: 11px 14px; border-radius: 12px;
+  font: 400 1rem var(--f-body); color: var(--moon);
+  background: rgb(236 230 216 / 0.07); border: 1px solid rgb(236 230 216 / 0.22);
+  transition: border-color 200ms ease, background-color 200ms ease;
+}
+.field select option { color: #18231C; }
+.field textarea { min-height: 92px; resize: vertical; }
+.field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: #E5BE8C; background: rgb(236 230 216 / 0.11); }
+.form .summary { font-size: 0.92rem; color: var(--lichen); min-height: 1.5em; }
+.form .btn { width: 100%; }
+.form .fine { font-size: 0.85rem; color: var(--lichen); }
+@media (max-width: 900px) { .enquire-copy, .form { grid-column: 1 / -1; } }
+@media (max-width: 480px) { .row { grid-template-columns: 1fr; } }
+
+/* footer */
+.foot { background: var(--night); color: var(--lichen); padding-block: 56px calc(56px + var(--barh, 0px)); border-top: 1px solid rgb(236 230 216 / 0.08); }
+.foot-grid { display: grid; grid-template-columns: auto 1fr auto; gap: 28px 48px; align-items: start; }
+.foot img { width: 150px; }
+.foot ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px 22px; }
+.foot a { color: var(--moon); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
+@media (hover: hover) and (pointer: fine) { .foot a:hover { text-decoration: underline; } }
+@media (max-width: 760px) { .foot-grid { grid-template-columns: 1fr; } }
+
+/* time-of-day dial (signature) */
+.dial {
+  position: fixed; z-index: 40;
+  right: max(18px, env(safe-area-inset-right, 0px));
+  bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  display: flex; align-items: center; gap: 12px;
+  padding: 8px 16px 8px 10px; border-radius: 999px;
+  pointer-events: none;
+  -webkit-backdrop-filter: blur(12px) saturate(150%); backdrop-filter: blur(12px) saturate(150%);
+}
+.dial svg { width: 64px; height: 36px; overflow: visible; }
+.dial .arc { fill: none; stroke: rgb(236 230 216 / 0.35); stroke-width: 1.5; stroke-dasharray: 2 4; }
+.dial .horizon { stroke: rgb(236 230 216 / 0.5); stroke-width: 1; }
+.dial .orb { transition: fill 600ms ease; }
+.dial-text { display: grid; line-height: 1.2; min-width: 9.5rem; }
+.dial-text time { font-family: var(--f-display); font-size: 1.1rem; font-variant-numeric: tabular-nums; }
+.dial-text span { font-size: 0.8rem; color: var(--lichen); }
+@media (max-width: 900px) { .dial { display: none; } }
+
+/* mobile booking bar */
+.bar { display: none; }
+@media (max-width: 900px) {
+  :root { --barh: 76px; }
+  .bar {
+    display: flex; gap: 8px; position: fixed; z-index: 45; left: 0; right: 0; bottom: 0;
+    padding: 10px max(12px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(12px, env(safe-area-inset-left, 0px));
+    border-radius: 0; border-left: 0; border-right: 0; border-bottom: 0;
+  }
+  .bar .btn { flex: 1; }
+}
+
+/* wildlife layers */
+.fx { position: absolute; inset: 0; width: 100%; height: 100%; display: block; pointer-events: none; }
+.fx-birds { z-index: 1; }
+.fx-strip { top: auto; bottom: 0; height: clamp(56px, 8.5vw, 120px); }
+.chapter > .wrap { position: relative; z-index: 1; }
+.enquire-grid { z-index: 1; }
+
+/* scroll reveals: visible at rest, they only settle into place */
+.js .rv { transition: transform 1000ms var(--ease-out); }
+.js .rv.pending { transform: translateY(26px); }
+.js .rv-img { transition: clip-path 1200ms var(--ease-in-out); }
+.js .rv-img.pending { clip-path: inset(9% 0 0 0 round var(--r-lg)); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .mist span, .fireflies i { animation: none; }
+  .fireflies i { opacity: 0.6; }
+  .js .hero-card > *, .js .hero-photo img { animation: none; }
+  .js .rv, .js .rv-img { transition: none; }
+  .js .rv.pending { transform: none; }
+  .js .rv-img.pending { clip-path: none; }
+  .mist { transform: none !important; }
+  dialog.lb[open] { animation: none; }
+}
+</style>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <nav class="nav-bar glass" aria-label="Main">
+    <a class="nav-logo" href="#top" aria-label="Whispering Willows, back to top"><img src="img/logo-white.png" alt="" width="55" height="40"></a>
+    <ul class="nav-links">
+      <li><a href="#stays">Stays</a></li>
+      <li><a href="#estate">The estate</a></li>
+      <li><a href="#wildlife">Wildlife</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#getting-here">Getting here</a></li>
+    </ul>
+    <a class="btn btn-book" href="#enquire">Enquire</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top" data-time="06:10" data-note="Mist on the ridges">
+  <div class="hero-photo"><img src="img/whispering-willows-estate-golden-hour-1024.jpg" srcset="img/whispering-willows-estate-golden-hour-1024.jpg 1024w, img/whispering-willows-estate-golden-hour.jpg 2048w" sizes="100vw" alt="Early sun over the plantation slopes at Whispering Willows, Mudumalai" width="1024" height="683" fetchpriority="high"></div>
+  <div class="mist" aria-hidden="true"><span></span><span></span><span></span></div>
+  <div class="hero-fade" aria-hidden="true"></div>
+  <div class="hero-inner wrap">
+    <div class="hero-card glass">
+      <h1>Wake to mist over the Mudumalai hills</h1>
+      <p class="lede">Whispering Willows is a small estate stay at Cheenakolly in the Nilgiris, among plantations on the edge of Mudumalai Tiger Reserve. Four ways to stay, a home kitchen, and the forest just down the road.</p>
+      <div class="hero-actions">
+        <a class="btn btn-book" href="https://wa.me/918514005000?text=Hello%20Whispering%20Willows%2C%20I%27d%20like%20to%20enquire%20about%20a%20stay." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z"/></svg>
+          Enquire on WhatsApp
+        </a>
+        <a class="btn btn-glass" href="tel:+918514005000">Call +91 85140 05000</a>
+      </div>
+      <p class="hero-meta"><span>Ruby Estate, Cheenakolly</span><span>Mudumalai, The Nilgiris</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="chapter ch-dawn" aria-labelledby="h-intro" data-time="07:00" data-note="Birdsong from the deck">
+  <canvas class="fx" id="fxLeavesIntro" aria-hidden="true"></canvas>
+  <div class="wrap intro">
+    <div class="intro-text">
+      <h2 id="h-intro" class="rv">The heart of the jungle</h2>
+      <p class="lede rv">Whispering Willows sits inside Ruby Estate, wrapped in plantation and forest. Rooms are furnished with handpicked old wooden furniture and curios. The open deck looks across the hills, and there is a pond on the estate where we take guests fishing.</p>
+      <p class="rv muted">It suits slow days: birds at first light, mist drifting through in the afternoon, and Mudumalai close enough for an early safari.</p>
+      <dl class="facts rv">
+        <div><dt>Four ways to stay</dt><dd>Luxury tents, a suite, superior and family rooms</dd></div>
+        <div><dt>On the estate</dt><dd>Open deck, fishing pond, plantation paths</dd></div>
+        <div><dt>Home kitchen</dt><dd>Simple South Indian food, cooked here</dd></div>
+        <div><dt>Mudumalai</dt><dd>Tiger reserve, safaris and the elephant camp nearby</dd></div>
+      </dl>
+    </div>
+    <div class="intro-photo">
+      <figure class="main rv-img"><img src="img/whispering-willows-deck-view-1024.jpg" srcset="img/whispering-willows-deck-view-1024.jpg 1024w, img/whispering-willows-deck-view.jpg 2048w" sizes="(max-width: 900px) 100vw, 50vw" alt="View from the open deck across the plantation and wooded hills" width="1024" height="683" loading="lazy"></figure>
+      <figure class="inset rv-img"><img src="img/whispering-willows-cottage-day-1024.jpg" srcset="img/whispering-willows-cottage-day-1024.jpg 1024w, img/whispering-willows-cottage-day.jpg 2048w" sizes="(max-width: 900px) 100vw, 50vw" alt="The green estate cottage with its garden path" width="1024" height="670" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="chapter ch-morning" id="stays" aria-labelledby="h-stays" data-time="09:30" data-note="Sun through the shade trees">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="h-stays" class="rv">Four ways to stay</h2>
+      <p class="lede muted rv">Each room has its own bathroom and the same rustic, lived-in feel. Pick the one that fits who you're travelling with.</p>
+    </div>
+    <div class="stays">
+      <article class="stay stay--lead">
+        <div class="stay-photo rv-img">
+          <img src="img/whispering-willows-luxury-tent-1024.jpg" srcset="img/whispering-willows-luxury-tent-1024.jpg 1024w, img/whispering-willows-luxury-tent.jpg 2048w" sizes="(max-width: 900px) 100vw, 50vw" alt="Inside a luxury tent: double bed, red curtains and timber floor" width="1024" height="683" loading="lazy">
+          <div class="stay-card glass">
+            <h3>Luxury Tent</h3>
+            <p class="small">A furnished tent on a timber floor, with modern comforts and the sounds of the estate all around you at night.</p>
+            <ul class="chips"><li>Timber floor</li><li>Writing desk</li><li>Mini fridge</li><li>Ensuite bathroom</li></ul>
+            <a class="stay-link" href="#enquire" data-room="Luxury Tent">Enquire about the Luxury Tent</a>
+          </div>
+        </div>
+      </article>
+      <article class="stay stay--wide">
+        <div class="stay-photo rv-img"><img src="img/whispering-willows-deluxe-suite-1024.jpg" srcset="img/whispering-willows-deluxe-suite-1024.jpg 1024w, img/whispering-willows-deluxe-suite.jpg 2048w" sizes="(max-width: 900px) 100vw, 50vw" alt="Deluxe Suite bedroom with a red bedspread and carved wooden door" width="1024" height="683" loading="lazy"></div>
+        <div class="stay-body rv">
+          <h3>Deluxe Suite</h3>
+          <p class="muted">Our largest stay, with an extra living room and a sit-out. Good for two couples or a longer, slower visit.</p>
+          <ul class="chips"><li>Separate living room</li><li>Sit-out</li><li>Ensuite bathroom</li></ul>
+          <a class="stay-link" href="#enquire" data-room="Deluxe Suite">Enquire about the Deluxe Suite</a>
+        </div>
+      </article>
+      <article class="stay stay--compact">
+        <div class="stay-photo rv-img"><img src="img/whispering-willows-superior-room-1024.jpg" srcset="img/whispering-willows-superior-room-1024.jpg 1024w, img/whispering-willows-superior-room.jpg 2048w" sizes="(max-width: 900px) 100vw, 50vw" alt="Superior Room with a double bed and wooden furniture" width="1024" height="683" loading="lazy"></div>
+        <div class="stay-body rv">
+          <h3>Superior Room</h3>
+          <p class="muted">Spacious and full of light, with old wooden furniture and an ensuite bathroom.</p>
+          <a class="stay-link" href="#enquire" data-room="Superior Room">Enquire about the Superior Room</a>
+        </div>
+      </article>
+      <article class="stay stay--compact stay--drop">
+        <div class="stay-photo rv-img"><img src="img/whispering-willows-family-room-1024.jpg" srcset="img/whispering-willows-family-room-1024.jpg 1024w, img/whispering-willows-family-room.jpg 2048w" sizes="(max-width: 900px) 100vw, 50vw" alt="Family Room with a bunk bed and a double bed" width="1024" height="683" loading="lazy"></div>
+        <div class="stay-body rv">
+          <h3>Family Room</h3>
+          <p class="muted">Four beds, including a bunk, so the family can stay in one room.</p>
+          <ul class="chips"><li>Sleeps four</li><li>Ensuite bathroom</li></ul>
+          <a class="stay-link" href="#enquire" data-room="Family Room">Enquire about the Family Room</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="chapter ch-noon" id="estate" aria-labelledby="h-estate" data-time="12:00" data-note="Noon on the estate">
+  <div class="wrap estate">
+    <figure class="estate-photo">
+      <div class="frame rv-img"><img src="img/whispering-willows-estate-pond-1024.jpg" srcset="img/whispering-willows-estate-pond-1024.jpg 1024w, img/whispering-willows-estate-pond.jpg 2048w" sizes="(max-width: 900px) 100vw, 50vw" alt="The estate pond reflecting tall areca palms" width="1024" height="683" loading="lazy"></div>
+      <figcaption class="muted">The pond on the estate, ringed by areca palms. Bring a rod or borrow ours.</figcaption>
+    </figure>
+    <div class="estate-text">
+      <h2 id="h-estate" class="rv">Life on the estate</h2>
+      <p class="muted rv">Most of the day happens outdoors. This is what's here when you arrive.</p>
+      <ul class="amenities rv">
+        <li><b>Open deck</b><span>Watch the mist come off the hills with a cup of tea.</span></li>
+        <li><b>Fishing pond</b><span>Inside the estate. We're happy to take you out.</span></li>
+        <li><b>Plantation paths</b><span>Walk through the estate's coffee and areca.</span></li>
+        <li><b>Home kitchen</b><span>Meals cooked on site. Tell us your meal plan when you enquire.</span></li>
+        <li><b>Hosts on site</b><span>The caretaker and manager live on the estate.</span></li>
+        <li><b>Parking</b><span>Free parking within the estate.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="chapter ch-afternoon" id="dining" aria-labelledby="h-dining" data-time="13:30" data-note="Lunch from the estate kitchen">
+  <div class="wrap kitchen">
+    <div class="kitchen-text">
+      <h2 id="h-dining" class="rv">From the estate kitchen</h2>
+      <p class="lede rv">Food here is simple and home-style: South Indian breakfasts served on a banana leaf, and lunches and dinners cooked to order in the estate kitchen.</p>
+      <blockquote class="pull rv"><p>&ldquo;The hosts are very friendly and understanding and the food is very tasty.&rdquo;</p><cite>Raunak Sachdev, guest</cite></blockquote>
+      <p class="muted small rv">Any dietary needs or a meal plan in mind? Mention it when you enquire.</p>
+    </div>
+    <figure class="kitchen-photo">
+      <div class="frame rv-img"><img src="img/whispering-willows-kitchen-breakfast-1024.jpg" srcset="img/whispering-willows-kitchen-breakfast-1024.jpg 1024w, img/whispering-willows-kitchen-breakfast.jpg 2048w" sizes="(max-width: 900px) 100vw, 50vw" alt="Steamed rice cakes on a banana leaf, garnished with mint" width="1024" height="684" loading="lazy"></div>
+    </figure>
+  </div>
+</section>
+
+<section class="herd-band" aria-label="Wild elephants of the Nilgiri forests" data-time="18:10" data-note="The herd heads for water">
+  <div class="w3d" data-scene="herd" role="img" aria-label="Illustrative 3D animation: two elephants and a calf walk through misty forest at dusk while crows fly overhead" style="background-image: url(img/3d/herd.jpg)"></div>
+  <div class="wrap herd-caption">
+    <p class="herd-note glass">Wild Asian elephants move through these forests. Mudumalai is one of the best places in India to see them.</p>
+    <button type="button" class="vid-toggle" hidden aria-pressed="false" aria-label="Pause the elephant herd animation"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" fill="currentColor" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="i-play" fill="currentColor" d="M8 5.5v13l10.5-6.5z"/></svg></button>
+  </div>
+</section>
+
+<section class="chapter ch-dusk dark" id="wildlife" aria-labelledby="h-wild" data-time="18:30" data-note="Dusk, the forest wakes">
+  <div class="wrap wild">
+    <div class="wild-intro">
+      <h2 id="h-wild" class="rv">Mudumalai is next door</h2>
+      <p class="lede rv">Mudumalai Tiger Reserve is part of the Nilgiri Biosphere Reserve, where forest runs unbroken into Bandipur and Wayanad. Elephant herds cross the roads here, and tigers and leopards share the forest with gaur and deer.</p>
+      <p class="muted rv">Who you might meet on a safari:</p>
+      <ul class="species rv">
+        <li><b>Asian elephant</b><i>Elephas maximus</i></li>
+        <li><b>Bengal tiger</b><i>Panthera tigris</i></li>
+        <li><b>Indian gaur</b><i>Bos gaurus</i></li>
+        <li><b>Indian leopard</b><i>Panthera pardus fusca</i></li>
+        <li><b>Malabar giant squirrel</b><i>Ratufa indica</i></li>
+        <li><b>Spotted deer</b><i>Axis axis</i></li>
+      </ul>
+    </div>
+    <div class="wild-reel">
+      <figure class="reel reel--lead reel--photo rv-img" style="--o:38% 72%;--x1:-1.2%;--y1:-0.8%;--d:28s">
+        <div class="drift"><img src="img/wild/tiger-900.jpg" srcset="img/wild/tiger-900.jpg 900w, img/wild/tiger.jpg 1600w" sizes="(max-width: 900px) 92vw, 600px" alt="A wild tigress resting on a forest clearing at Kabini, looking straight at the camera" width="1600" height="1001" loading="lazy" decoding="async"></div>
+        <span class="motes" aria-hidden="true"><i style="--l:38%;--t:72%;--s:5px;--md:13s;--mdl:-5s;--dx:12px"></i><i style="--l:88%;--t:72%;--s:3px;--md:11s;--mdl:-14s;--dx:12px"></i><i style="--l:41%;--t:70%;--s:3px;--md:14s;--mdl:-11s;--dx:12px"></i><i style="--l:77%;--t:70%;--s:4px;--md:17s;--mdl:-10s;--dx:-9px"></i><i style="--l:37%;--t:75%;--s:3px;--md:17s;--mdl:-11s;--dx:-18px"></i><i style="--l:16%;--t:45%;--s:5px;--md:11s;--mdl:-4s;--dx:-17px"></i></span>
+        <figcaption>Tigress at Kabini, next to Mudumalai</figcaption>
+        <button type="button" class="vid-toggle" hidden aria-pressed="false" aria-label="Pause the tiger photo motion"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" fill="currentColor" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="i-play" fill="currentColor" d="M8 5.5v13l10.5-6.5z"/></svg></button>
+      </figure>
+      <figure class="reel  reel--photo rv-img" style="--o:45% 58%;--x1:1%;--y1:-1%;--d:24s;--delay:-7s">
+        <div class="drift"><img src="img/wild/elephant-640.jpg" srcset="img/wild/elephant-640.jpg 640w, img/wild/elephant.jpg 1200w" sizes="(max-width: 900px) 46vw, 300px" alt="A wild elephant and her small calf walking through green forest in Mudumalai" width="1200" height="900" loading="lazy" decoding="async"></div>
+        <span class="motes" aria-hidden="true"><i style="--l:87%;--t:51%;--s:5px;--md:16s;--mdl:-12s;--dx:15px"></i><i style="--l:11%;--t:64%;--s:3px;--md:11s;--mdl:-14s;--dx:-8px"></i><i style="--l:22%;--t:58%;--s:4px;--md:14s;--mdl:-6s;--dx:16px"></i><i style="--l:21%;--t:71%;--s:3px;--md:11s;--mdl:-11s;--dx:-5px"></i><i style="--l:60%;--t:52%;--s:3px;--md:17s;--mdl:-2s;--dx:-14px"></i><i style="--l:25%;--t:74%;--s:5px;--md:18s;--mdl:-2s;--dx:-10px"></i></span>
+        <figcaption>Calf, Mudumalai</figcaption>
+        <button type="button" class="vid-toggle" hidden aria-pressed="false" aria-label="Pause the elephant photo motion"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" fill="currentColor" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="i-play" fill="currentColor" d="M8 5.5v13l10.5-6.5z"/></svg></button>
+      </figure>
+      <figure class="reel reel--drop reel--photo rv-img" style="--o:34% 55%;--x1:-1%;--y1:0.6%;--d:26s;--delay:-13s">
+        <div class="drift"><img src="img/wild/gaur-640.jpg" srcset="img/wild/gaur-640.jpg 640w, img/wild/gaur.jpg 1200w" sizes="(max-width: 900px) 46vw, 300px" alt="A gaur bull with curved horns standing in forest undergrowth at Kabini" width="1200" height="900" loading="lazy" decoding="async"></div>
+        <span class="motes" aria-hidden="true"><i style="--l:37%;--t:58%;--s:4px;--md:13s;--mdl:-3s;--dx:-16px"></i><i style="--l:18%;--t:43%;--s:3px;--md:14s;--mdl:-6s;--dx:-17px"></i><i style="--l:66%;--t:66%;--s:4px;--md:17s;--mdl:-7s;--dx:18px"></i><i style="--l:32%;--t:60%;--s:3px;--md:18s;--mdl:-3s;--dx:-17px"></i><i style="--l:42%;--t:68%;--s:4px;--md:18s;--mdl:-14s;--dx:6px"></i><i style="--l:22%;--t:77%;--s:4px;--md:12s;--mdl:-13s;--dx:-14px"></i></span>
+        <figcaption>Gaur bull, Kabini</figcaption>
+        <button type="button" class="vid-toggle" hidden aria-pressed="false" aria-label="Pause the gaur photo motion"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" fill="currentColor" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="i-play" fill="currentColor" d="M8 5.5v13l10.5-6.5z"/></svg></button>
+      </figure>
+      <p class="reel-credit muted">Photographed in the wild around the Nilgiri Biosphere Reserve. Photographers credited at the foot of the page.</p>
+    </div>
+  </div>
+</section>
+
+<section class="chapter ch-evening dark" id="gallery" aria-labelledby="h-gallery" data-time="19:30" data-note="Lamps on at the cottage">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="h-gallery" class="rv">Around the estate</h2>
+      <p class="muted rv">Tap a photo to see it larger.</p>
+    </div>
+    <div class="gallery" id="galleryGrid">
+      <button type="button" data-cap="The estate cottage at night"><img src="img/whispering-willows-cottage-night-1024.jpg" srcset="img/whispering-willows-cottage-night-1024.jpg 1024w, img/whispering-willows-cottage-night.jpg 2048w" sizes="(max-width: 900px) 100vw, 50vw" alt="The estate cottage lit up at night" width="1024" height="683" loading="lazy"><span class="cap">Cottage at night</span></button>
+      <button type="button" data-cap="Luxury Tent, with its red curtains and timber floor"><img src="img/whispering-willows-tent-interior-wide-1024.jpg" srcset="img/whispering-willows-tent-interior-wide-1024.jpg 1024w, img/whispering-willows-tent-interior-wide.jpg 2048w" sizes="(max-width: 900px) 100vw, 50vw" alt="Luxury Tent interior with red curtains, easy chair and desk" width="1024" height="683" loading="lazy"><span class="cap">Luxury Tent</span></button>
+      <button type="button" data-cap="Storm clouds over the green-roofed cottage"><img src="img/whispering-willows-cottage-storm-sky-1024.jpg" srcset="img/whispering-willows-cottage-storm-sky-1024.jpg 1024w, img/whispering-willows-cottage-storm-sky.jpg 2048w" sizes="(max-width: 900px) 100vw, 50vw" alt="Green-roofed cottage under a dramatic monsoon sky" width="1024" height="683" loading="lazy"><span class="cap">Monsoon sky</span></button>
+      <button type="button" data-cap="The plantation from the open deck"><img src="img/whispering-willows-deck-view-1024.jpg" srcset="img/whispering-willows-deck-view-1024.jpg 1024w, img/whispering-willows-deck-view.jpg 2048w" sizes="(max-width: 900px) 100vw, 50vw" alt="Plantation and hills seen from the deck" width="1024" height="683" loading="lazy"><span class="cap">From the deck</span></button>
+      <button type="button" data-cap="Breakfast on a banana leaf"><img src="img/whispering-willows-kitchen-breakfast-1024.jpg" srcset="img/whispering-willows-kitchen-breakfast-1024.jpg 1024w, img/whispering-willows-kitchen-breakfast.jpg 2048w" sizes="(max-width: 900px) 100vw, 50vw" alt="Rice cakes on a banana leaf" width="1024" height="684" loading="lazy"><span class="cap">Breakfast</span></button>
+      <button type="button" data-cap="The estate pond and areca palms"><img src="img/whispering-willows-estate-pond-1024.jpg" srcset="img/whispering-willows-estate-pond-1024.jpg 1024w, img/whispering-willows-estate-pond.jpg 2048w" sizes="(max-width: 900px) 100vw, 50vw" alt="Pond reflecting palm trees" width="1024" height="683" loading="lazy"><span class="cap">The pond</span></button>
+      <button type="button" data-cap="Luxury Tent by lamplight"><img src="img/whispering-willows-tent-interior-lamp-1024.jpg" srcset="img/whispering-willows-tent-interior-lamp-1024.jpg 1024w, img/whispering-willows-tent-interior-lamp.jpg 2048w" sizes="(max-width: 900px) 100vw, 50vw" alt="Luxury Tent with a lamp lit on the desk" width="1024" height="683" loading="lazy"><span class="cap">Tent by lamplight</span></button>
+      <button type="button" data-cap="The estate cottage by day"><img src="img/whispering-willows-cottage-day-1024.jpg" srcset="img/whispering-willows-cottage-day-1024.jpg 1024w, img/whispering-willows-cottage-day.jpg 2048w" sizes="(max-width: 900px) 100vw, 50vw" alt="Estate cottage in sunshine" width="1024" height="670" loading="lazy"><span class="cap">The cottage</span></button>
+      <button type="button" data-cap="A tent bedroom with a mini fridge and side room"><img src="img/whispering-willows-tent-bedroom-1024.jpg" srcset="img/whispering-willows-tent-bedroom-1024.jpg 1024w, img/whispering-willows-tent-bedroom.jpg 2048w" sizes="(max-width: 900px) 100vw, 50vw" alt="Tent bedroom with a navy and red bed" width="1024" height="683" loading="lazy"><span class="cap">Tent bedroom</span></button>
+    </div>
+  </div>
+</section>
+
+<section class="chapter ch-night dark" id="getting-here" aria-labelledby="h-reach" data-time="20:30" data-note="Eyes in the undergrowth">
+  <canvas class="fx fx-strip" id="fxEyesReach" aria-hidden="true"></canvas>
+  <div class="wrap reach">
+    <div class="reach-addr">
+      <h2 id="h-reach" class="rv">Getting here</h2>
+      <address class="addr rv">Whispering Willows<br>Ruby Estate, Mannuvayal, Cheenakolly<br>Mudumalai, Tamil Nadu 643211</address>
+      <div class="hero-actions rv">
+        <a class="btn btn-glass" href="https://www.google.com/maps/search/?api=1&amp;query=Whispering+Willows+Cheenakolly+Mudumalai" target="_blank" rel="noopener">Open in Google Maps</a>
+        <button type="button" class="copy-btn" data-copy="Whispering Willows, Ruby Estate, Mannuvayal, Cheenakolly, Mudumalai, Tamil Nadu 643211">Copy address</button>
+      </div>
+      <p class="muted small rv">We'll send you the exact map pin on WhatsApp when you book.</p>
+    </div>
+    <div class="reach-routes rv">
+      <div class="route"><h3>By road</h3><p>From Mysuru and Bengaluru through Bandipur and Theppakadu. From Ooty and Coimbatore over the Nilgiri ghats.</p></div>
+      <div class="route"><h3>By air</h3><p>Nearest airports are Mysuru, Coimbatore and Kozhikode. Bengaluru has the most flights.</p></div>
+      <div class="route"><h3>By rail</h3><p>Mysuru, or the Nilgiri Mountain Railway to Udhagamandalam (Ooty), then by road.</p></div>
+      <p class="alert"><strong>Plan to arrive before dark.</strong> The forest roads through Bandipur and Mudumalai are closed to traffic at night, roughly 9&nbsp;pm to 6&nbsp;am.</p>
+    </div>
+  </div>
+</section>
+
+<section class="chapter ch-night dark" aria-labelledby="h-reviews" data-time="21:00" data-note="Stars over the canopy" style="padding-top: 0;">
+  <div class="wrap">
+    <div class="section-head"><h2 id="h-reviews" class="rv">What guests say</h2></div>
+    <div class="reviews">
+      <blockquote class="review-lead rv"><p>&ldquo;Beautiful location in the middle of forest. The caretaker and the manager were very hospitable. Food was homely and good.&rdquo;</p><cite>Guest who stayed in the Deluxe Suite</cite></blockquote>
+      <div class="review-side">
+        <blockquote class="rv"><p>&ldquo;Good location and very helpful staff. Surely worth the visit during the rainy season.&rdquo;</p><cite>Sweta Bhatt</cite></blockquote>
+        <blockquote class="rv"><p>&ldquo;Watching birds and coffee estates around. The hosts are very friendly.&rdquo;</p><cite>Raunak Sachdev</cite></blockquote>
+        <a class="stay-link rv" href="https://www.booking.com/hotel/in/whispering-willows.html" target="_blank" rel="noopener">Read more reviews on Booking.com</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="enquire dark" id="enquire" aria-labelledby="h-enquire" data-time="22:00" data-note="Fireflies in the garden">
+  <div class="enquire-bg" aria-hidden="true"><img src="img/whispering-willows-cottage-night-1024.jpg" srcset="img/whispering-willows-cottage-night-1024.jpg 1024w, img/whispering-willows-cottage-night.jpg 2048w" sizes="(max-width: 900px) 100vw, 50vw" alt="" width="1024" height="683" loading="lazy"></div>
+  <div class="fireflies" aria-hidden="true" id="fireflies"></div>
+  <canvas class="fx fx-strip" id="fxEyesEnquire" aria-hidden="true"></canvas>
+  <div class="wrap enquire-grid">
+    <div class="enquire-copy">
+      <h2 id="h-enquire">Plan your stay</h2>
+      <p class="lede">Tell us your dates and who's coming. We reply on WhatsApp with availability, rates and the map pin. Booking direct means you talk to the people who'll be hosting you.</p>
+      <div class="contact-lines">
+        <div class="contact-line"><span class="num">+91 85140 05000</span><button type="button" class="copy-btn" data-copy="+91 85140 05000">Copy number</button></div>
+        <div class="contact-line">
+          <a class="btn btn-glass" href="tel:+918514005000">Call us</a>
+          <a class="btn btn-glass" href="https://www.booking.com/hotel/in/whispering-willows.html" target="_blank" rel="noopener">Book on Booking.com</a>
+        </div>
+      </div>
+    </div>
+    <form class="form glass" id="enquiryForm" novalidate>
+      <h3>Enquire on WhatsApp</h3>
+      <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" placeholder="e.g. Anjali Menon"></div>
+      <div class="row">
+        <div class="field"><label for="f-in">Check-in</label><input id="f-in" name="checkin" type="date"></div>
+        <div class="field"><label for="f-out">Check-out</label><input id="f-out" name="checkout" type="date"></div>
+      </div>
+      <div class="row">
+        <div class="field"><label for="f-adults">Adults</label><select id="f-adults" name="adults"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></div>
+        <div class="field"><label for="f-kids">Children</label><select id="f-kids" name="kids"><option selected>0</option><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
+      </div>
+      <div class="field"><label for="f-room">Stay</label>
+        <select id="f-room" name="room"><option>Not sure yet</option><option>Luxury Tent</option><option>Deluxe Suite</option><option>Superior Room</option><option>Family Room</option></select>
+      </div>
+      <div class="field"><label for="f-msg">Anything else? (optional)</label><textarea id="f-msg" name="message" placeholder="Safari, meal plan, an occasion..."></textarea></div>
+      <p class="summary" id="f-summary" aria-live="polite"></p>
+      <a class="btn btn-book" id="waSend" href="https://wa.me/918514005000" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z"/></svg>
+        Send enquiry on WhatsApp
+      </a>
+      <p class="fine">Opens WhatsApp with your details filled in. Nothing is sent until you press send there.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <img src="img/logo-white.png" alt="Whispering Willows" width="150" height="109" loading="lazy">
+    <div>
+      <p>Ruby Estate, Mannuvayal, Cheenakolly, Mudumalai, Tamil Nadu 643211</p>
+      <p>Bookings: +91 85140 05000</p>
+    </div>
+    <ul>
+      <li><a href="#stays">Stays</a></li>
+      <li><a href="#estate">Estate</a></li>
+      <li><a href="#wildlife">Wildlife</a></li>
+      <li><a href="#getting-here">Getting here</a></li>
+      <li><a href="#enquire">Enquire</a></li>
+    </ul>
+  </div>
+  <div class="wrap"><p class="small" style="margin-top: 28px;">&copy; 2026 Whispering Willows. All rights reserved.</p>
+  <p class="small credits">Wildlife photographs, cropped and resized by Whispering Willows: <a href="https://commons.wikimedia.org/wiki/File:Royal_Bengal_Tiger_Kabini.jpg" rel="noopener">tigress at Kabini</a> by Rohit Varma (<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener license">CC BY-SA 4.0</a>); <a href="https://commons.wikimedia.org/wiki/File:ELEPHANT_IN_MUDUMALAI.jpg" rel="noopener">elephant and calf in Mudumalai</a> by Mitali Banerji (<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener license">CC BY-SA 4.0</a>); our adapted copies of these two are shared under the same licence; <a href="https://commons.wikimedia.org/wiki/File:An_immense_powerful_beast_(52077241519).jpg" rel="noopener">gaur bull at Kabini</a> by Kandukuru Nagarjun (<a href="https://creativecommons.org/licenses/by/2.0/" rel="noopener license">CC BY 2.0</a>), all via Wikimedia Commons. 3D models in the elephant band under Creative Commons, compressed, recoloured and re-timed by Whispering Willows: <a href="https://github.com/animalanimator/african-elephant-rig-blender" rel="noopener">African Elephant Bull 3D model</a> by <a href="https://animalanimator.com" rel="noopener">AnimalAnimator.com</a> (<a href="https://animalanimator.com/the-ultimate-african-elephant-for-animal-animators/" rel="noopener">elephant guide</a>), licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener license">CC BY 4.0</a>, reshaped by us as Asian elephants with smaller ears and, for cows and calves, shortened tusks; <a href="https://sketchfab.com/models/d5a9b0df4da3493688b63ce42c8a83e2" rel="noopener">&ldquo;Crow&rdquo; by Alexei Ostapenko</a> (<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener license">CC BY 4.0</a>). Ferns, shrubs, mossy rocks and forest light from <a href="https://polyhaven.com" rel="noopener">Poly Haven</a> (<a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noopener">CC0</a>).</p></div>
+</footer>
+
+<div class="dial glass" aria-hidden="true">
+  <svg viewBox="0 0 64 36"><line class="horizon" x1="0" y1="32" x2="64" y2="32"/><path class="arc" d="M6 32 A26 26 0 0 1 58 32"/><circle class="orb" id="orb" r="4.5" cx="0" cy="0" fill="#F3D9A4"/></svg>
+  <div class="dial-text"><time id="dialTime">06:10</time><span id="dialNote">Mist on the ridges</span></div>
+</div>
+
+<div class="bar glass">
+  <a class="btn btn-book" href="https://wa.me/918514005000?text=Hello%20Whispering%20Willows%2C%20I%27d%20like%20to%20enquire%20about%20a%20stay." target="_blank" rel="noopener">WhatsApp</a>
+  <a class="btn btn-glass" href="tel:+918514005000">Call</a>
+</div>
+
+<dialog class="lb" id="lightbox" aria-label="Photo viewer">
+  <figure class="lb-fig">
+    <img id="lbImg" src="img/whispering-willows-cottage-night.jpg" alt="">
+    <div class="lb-bar">
+      <figcaption id="lbCap"></figcaption>
+      <button type="button" class="icon-btn" id="lbPrev" aria-label="Previous photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button type="button" class="icon-btn" id="lbNext" aria-label="Next photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 5l7 7-7 7"/></svg></button>
+      <button type="button" class="icon-btn" id="lbClose" aria-label="Close photo viewer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+  </figure>
+</dialog>
+
+<script>
+(function () {
+  var doc = document.documentElement;
+  doc.classList.add('js');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var WA = '918514005000';
+
+  var mistEl = document.querySelector('.hero .mist');
+
+  /* ---- time-of-day dial + hero parallax ---- */
+  var orb = document.getElementById('orb'), dialTime = document.getElementById('dialTime'), dialNote = document.getElementById('dialNote');
+  var hero = document.querySelector('.hero'), ticking = false, heroH = hero.offsetHeight, maxScroll = 1;
+  function measure() { heroH = hero.offsetHeight; maxScroll = Math.max(1, doc.scrollHeight - window.innerHeight); }
+  measure();
+  window.addEventListener('load', measure);
+  if (window.ResizeObserver) new ResizeObserver(measure).observe(document.body);
+  function frame() {
+    ticking = false;
+    var y = window.scrollY, max = maxScroll;
+    var p = Math.min(1, Math.max(0, y / max));
+    var th = Math.PI * (1 - p);
+    var cx = 32 + 26 * Math.cos(th), cy = 32 - 26 * Math.sin(th);
+    orb.setAttribute('transform', 'translate(' + cx.toFixed(2) + ' ' + cy.toFixed(2) + ')');
+    orb.setAttribute('fill', p < 0.55 ? '#F3D9A4' : p < 0.68 ? '#E5A06A' : '#E8E4F0');
+    if (!reduce && y < heroH) {
+      mistEl.style.transform = 'translate3d(0,' + (-y * 0.12).toFixed(1) + 'px,0)';
+    }
+  }
+  function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', function () { measure(); onScroll(); });
+  frame();
+
+  var chapters = document.querySelectorAll('[data-time]');
+  if ('IntersectionObserver' in window) {
+    var cio = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { dialTime.textContent = e.target.dataset.time; dialNote.textContent = e.target.dataset.note; }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    chapters.forEach(function (c) { cio.observe(c); });
+
+    /* ---- reveals: only for content that starts below the fold ---- */
+    var vh = window.innerHeight;
+    var rio = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.remove('pending'); rio.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('.rv, .rv-img').forEach(function (el, i) {
+      if (reduce) return;
+      if (el.getBoundingClientRect().top > vh) { el.classList.add('pending'); el.style.transitionDelay = ((i % 3) * 60) + 'ms'; rio.observe(el); }
+    });
+  }
+
+  /* ---- fireflies ---- */
+  var ff = document.getElementById('fireflies');
+  for (var i = 0; i < 14; i++) {
+    var f = document.createElement('i');
+    f.style.left = (8 + Math.random() * 84) + '%';
+    f.style.top = (15 + Math.random() * 75) + '%';
+    f.style.animationDelay = (Math.random() * 7).toFixed(2) + 's';
+    f.style.animationDuration = (6 + Math.random() * 5).toFixed(2) + 's';
+    ff.appendChild(f);
+  }
+
+  /* ---- copy buttons ---- */
+  document.querySelectorAll('[data-copy]').forEach(function (b) {
+    var label = b.textContent;
+    b.addEventListener('click', function () {
+      var text = b.dataset.copy;
+      function done(msg) { b.textContent = msg; setTimeout(function () { b.textContent = label; }, 1800); }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () { done('Copied'); }, function () { fallback(); });
+      } else { fallback(); }
+      function fallback() {
+        var s = b.previousElementSibling;
+        if (s && s.classList.contains('num')) { var r = document.createRange(); r.selectNodeContents(s); var sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); done('Selected, press Ctrl+C'); }
+        else { done('Copy failed, select the text'); }
+      }
+    });
+  });
+
+  /* ---- enquiry: build the WhatsApp message live ---- */
+  var $ = function (id) { return document.getElementById(id); };
+  var fIn = $('f-in'), fOut = $('f-out'), send = $('waSend'), sum = $('f-summary'), room = $('f-room');
+  function iso(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+  function nice(v) { if (!v) return ''; var d = new Date(v + 'T00:00:00'); return d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }); }
+  var today = new Date(); fIn.min = iso(today);
+  function nights() { if (!fIn.value || !fOut.value) return 0; return Math.round((new Date(fOut.value) - new Date(fIn.value)) / 86400000); }
+  function build() {
+    if (fIn.value) { var nx = new Date(fIn.value + 'T00:00:00'); nx.setDate(nx.getDate() + 1); fOut.min = iso(nx); if (fOut.value && fOut.value <= fIn.value) fOut.value = iso(nx); }
+    var n = nights(), name = $('f-name').value.trim(), msg = $('f-msg').value.trim();
+    var a = $('f-adults').value, k = $('f-kids').value;
+    var lines = ['Hello Whispering Willows, I\'d like to enquire about a stay.'];
+    if (name) lines.push('Name: ' + name);
+    if (fIn.value) lines.push('Check-in: ' + nice(fIn.value));
+    if (fOut.value) lines.push('Check-out: ' + nice(fOut.value) + (n > 0 ? ' (' + n + (n === 1 ? ' night)' : ' nights)') : ''));
+    lines.push('Guests: ' + a + (a === '1' ? ' adult' : ' adults') + (k !== '0' ? ', ' + k + (k === '1' ? ' child' : ' children') : ''));
+    lines.push('Stay: ' + room.value);
+    if (msg) lines.push(msg);
+    send.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(lines.join('\n'));
+    sum.textContent = n > 0 ? n + (n === 1 ? ' night' : ' nights') + ', ' + room.value + ', ' + a + (a === '1' ? ' adult' : ' adults') + (k !== '0' ? ' + ' + k + (k === '1' ? ' child' : ' children') : '') : 'Add your dates to include them in the message.';
+  }
+  document.getElementById('enquiryForm').addEventListener('input', build);
+  document.getElementById('enquiryForm').addEventListener('change', build);
+  document.getElementById('enquiryForm').addEventListener('submit', function (e) { e.preventDefault(); });
+  document.querySelectorAll('[data-room]').forEach(function (l) {
+    l.addEventListener('click', function () { room.value = l.dataset.room; build(); setTimeout(function () { fIn.focus({ preventScroll: true }); }, 700); });
+  });
+  build();
+
+  /* ---- gallery lightbox ---- */
+  var lb = $('lightbox'), lbImg = $('lbImg'), lbCap = $('lbCap'), items = Array.prototype.slice.call(document.querySelectorAll('#galleryGrid button')), cur = 0, opener = null;
+  function show(i) { cur = (i + items.length) % items.length; var im = items[cur].querySelector('img'); lbImg.src = im.src.replace('-1024.jpg', '.jpg'); lbImg.alt = im.alt; lbCap.textContent = items[cur].dataset.cap; }
+  items.forEach(function (b, i) { b.addEventListener('click', function () { opener = b; show(i); if (lb.showModal) lb.showModal(); }); });
+  $('lbPrev').addEventListener('click', function () { show(cur - 1); });
+  $('lbNext').addEventListener('click', function () { show(cur + 1); });
+  $('lbClose').addEventListener('click', function () { lb.close(); });
+  lb.addEventListener('click', function (e) { if (e.target === lb) lb.close(); });
+  lb.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'ArrowRight') show(cur + 1); });
+  lb.addEventListener('close', function () { if (opener) opener.focus(); });
+
+  /* wildlife photo reels: pause button, and no animating while off screen */
+  var reels = Array.prototype.slice.call(document.querySelectorAll('.reel--photo'));
+  reels.forEach(function (r) {
+    var btn = r.querySelector('.vid-toggle'); if (!btn) return;
+    btn.hidden = false;
+    btn.addEventListener('click', function () {
+      var paused = r.classList.toggle('is-paused');
+      btn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+      btn.setAttribute('aria-label', btn.getAttribute('aria-label').replace(/^(Pause|Play)/, paused ? 'Play' : 'Pause'));
+    });
+  });
+  if ('IntersectionObserver' in window) {
+    var off = new IntersectionObserver(function (es) { es.forEach(function (e) { e.target.classList.toggle('is-off', !e.isIntersecting); }); });
+    reels.forEach(function (r) { off.observe(r); });
+  }
+})();
+</script>
+
+<script>
+/* ===== Wildlife layer: procedural canvas animals, one shared frame loop ===== */
+(function () {
+  if (!window.ResizeObserver || !window.IntersectionObserver) return;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var DPR = Math.min(window.devicePixelRatio || 1, 2);
+  var TAU = Math.PI * 2, scenes = [], raf = 0, last = 0;
+  function rand(a, b) { return a + Math.random() * (b - a); }
+
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { var s = e.target._scene; if (s) s.vis = e.isIntersecting; });
+    kick();
+  }, { rootMargin: '80px 0px' });
+
+  function scene(id, init, draw, still, lowRes) {
+    var c = document.getElementById(id); if (!c) return;
+    var s = { c: c, ctx: c.getContext('2d'), w: 0, h: 0, vis: false, st: null, t: 0, draw: draw, still: still || 0, dpr: lowRes ? 1 : DPR };
+    c._scene = s;
+    new ResizeObserver(function () {
+      var r = c.getBoundingClientRect(), w = Math.round(r.width), h = Math.round(r.height);
+      if (!w || !h) return;
+      if (s.st && w === s.w && Math.abs(h - s.h) < 60) return; // ignore mobile URL-bar jitter
+      s.w = w; s.h = h; c.width = Math.round(w * s.dpr); c.height = Math.round(h * s.dpr);
+      s.ctx.setTransform(s.dpr, 0, 0, s.dpr, 0, 0);
+      s.st = init(s);
+      if (reduce) paint(s, 0);
+    }).observe(c);
+    io.observe(c);
+    scenes.push(s);
+  }
+  function paint(s, dt) {
+    s.ctx.clearRect(0, 0, s.w, s.h);
+    s.draw(s.ctx, s, reduce ? s.still : s.t, dt);
+  }
+  function tick(now) {
+    var dt = Math.min(0.05, (now - last) / 1000); last = now;
+    var any = false;
+    for (var i = 0; i < scenes.length; i++) {
+      var s = scenes[i];
+      if (s.vis && s.st) { s.t += dt; paint(s, dt); any = true; }
+    }
+    raf = any && !document.hidden ? requestAnimationFrame(tick) : 0;
+  }
+  function kick() {
+    if (reduce) { scenes.forEach(function (s) { if (s.vis && s.st) paint(s, 0); }); return; }
+    if (!raf && !document.hidden) { last = performance.now(); raf = requestAnimationFrame(tick); }
+  }
+  document.addEventListener('visibilitychange', kick);
+
+  window.__wildlife = { scenes: scenes };
+
+  /* ===== drifting leaves (day sections) and butterflies (estate) ===== */
+  var LEAF_COLS = ['rgba(150,112,62,0.55)', 'rgba(92,118,74,0.5)', 'rgba(124,86,52,0.5)', 'rgba(170,140,70,0.45)'];
+  function leaves(s, n) {
+    var a = [];
+    for (var i = 0; i < n; i++) a.push({ x: rand(0, s.w), y: rand(-s.h * 0.2, s.h), vy: rand(16, 30), amp: rand(18, 40), fs: rand(0.4, 0.9), p: rand(0, TAU), rot: rand(0, TAU), spin: rand(-0.9, 0.9), ff: rand(1.2, 2.4), L: rand(7, 12), col: LEAF_COLS[i % LEAF_COLS.length] });
+    return a;
+  }
+  function drawLeaves(ctx, s, arr, t, dt) {
+    for (var i = 0; i < arr.length; i++) {
+      var l = arr[i];
+      l.y += l.vy * dt; l.x += Math.sin(t * l.fs + l.p) * l.amp * dt; l.rot += l.spin * dt;
+      if (l.y > s.h + 20) { l.y = -20; l.x = rand(0, s.w); }
+      ctx.save(); ctx.translate(l.x, l.y); ctx.rotate(l.rot + Math.sin(t * l.fs + l.p) * 0.6); ctx.scale(1, Math.cos(t * l.ff + l.p) * 0.9 + 0.1);
+      ctx.fillStyle = l.col;
+      ctx.beginPath(); ctx.moveTo(0, -l.L); ctx.quadraticCurveTo(l.L * 0.62, 0, 0, l.L); ctx.quadraticCurveTo(-l.L * 0.62, 0, 0, -l.L); ctx.fill();
+      ctx.strokeStyle = 'rgba(60,50,30,0.35)'; ctx.lineWidth = 0.8;
+      ctx.beginPath(); ctx.moveTo(0, -l.L); ctx.lineTo(0, l.L + 3); ctx.stroke();
+      ctx.restore();
+    }
+  }
+  scene('fxLeavesIntro', function (s) { return { lv: reduce ? [] : leaves(s, s.w < 700 ? 3 : 6) }; },
+    function (ctx, s, t, dt) { drawLeaves(ctx, s, s.st.lv, t, dt); }, 0, true);
+  /* ===== NIGHT: eyeshine in the undergrowth ===== */
+  var EYES = ['#D9E27A', '#C6EBD2', '#EBCB6E'];   // tiger, deer, leopard
+  function eyesScene(id) {
+    scene(id, function (s) {
+      var w = s.w, h = s.h, band = h, ug = document.createElement('canvas');
+      ug.width = Math.round(w * DPR); ug.height = Math.round(band * DPR);
+      var g = ug.getContext('2d'); g.setTransform(DPR, 0, 0, DPR, 0, 0);
+      g.strokeStyle = 'rgba(30,44,36,0.95)'; g.fillStyle = 'rgba(30,44,36,0.95)'; g.lineCap = 'round';
+      for (var x = -10; x < w + 10; x += rand(5, 11)) {                 // grass
+        var gh = band * rand(0.25, 0.85), ln = rand(-0.4, 0.4);
+        g.lineWidth = rand(1.2, 2.4); g.beginPath(); g.moveTo(x, band); g.quadraticCurveTo(x + ln * gh * 0.3, band - gh * 0.6, x + ln * gh, band - gh); g.stroke();
+      }
+      for (var f = 0; f < w / 90; f++) {                                // fern fronds
+        var fx = rand(0, w), fl = band * rand(0.6, 1), fa = rand(-0.9, 0.9);
+        for (var q = 0; q < 1; q += 0.08) {
+          var px = fx + Math.sin(fa) * fl * q, py = band - Math.cos(fa) * fl * q + q * q * fl * 0.3;
+          g.beginPath(); g.ellipse(px, py, 7 * (1 - q) + 2, 1.6, fa + 1.2, 0, TAU); g.ellipse(px, py, 7 * (1 - q) + 2, 1.6, fa - 1.2, 0, TAU); g.fill();
+        }
+      }
+      var a = []; for (var i = 0; i < 2; i++) a.push({ state: 0, until: rand(0.5, 4), alpha: 0 });
+      return { pairs: a, ug: ug, band: band };
+    }, function (ctx, s, t, dt) {
+      var st = s.st, top = s.h - st.band;
+      st.pairs.forEach(function (e, i) {
+        if (reduce) { if (i) return; e.alpha = 0.8; e.x = s.w * 0.88; e.y = top + st.band * 0.45; e.gap = 12; e.col = EYES[0]; e.r = 1.2; e.blinkAt = -1; }
+        else if (t > e.until) {
+          if (e.state === 0) {                                     // appear somewhere new in the undergrowth
+            var left = Math.random() < 0.5;
+            e.x = s.w * (left ? rand(0.04, 0.3) : rand(0.7, 0.96)); e.y = top + st.band * rand(0.3, 0.62);
+            e.gap = rand(9, 14); e.r = e.gap / 10; e.col = EYES[Math.floor(rand(0, 3))];
+            e.state = 1; e.until = t + rand(3, 6.5); e.blinkAt = t + rand(0.8, 2);
+          } else { e.state = 0; e.until = t + rand(2.5, 7); }
+        }
+        if (!reduce) e.alpha += ((e.state ? 0.9 : 0) - e.alpha) * Math.min(1, dt * 2.2);
+        if (e.alpha < 0.02) return;
+        var bl = 1;
+        if (!reduce && t > e.blinkAt) { var q = (t - e.blinkAt) / 0.16; if (q < 1) bl = Math.abs(q * 2 - 1); else e.blinkAt = t + rand(1.6, 3.4); }
+        var drift = reduce ? 0 : Math.sin(t * 0.5 + i) * 2;
+        for (var sd = -1; sd <= 1; sd += 2) {
+          var ex = e.x + sd * e.gap / 2 + drift, ey = e.y;
+          var gr = ctx.createRadialGradient(ex, ey, 0, ex, ey, 8 * e.r);
+          gr.addColorStop(0, e.col); gr.addColorStop(1, 'rgba(0,0,0,0)');
+          ctx.globalAlpha = e.alpha * 0.45; ctx.fillStyle = gr; ctx.fillRect(ex - 9 * e.r, ey - 9 * e.r, 18 * e.r, 18 * e.r);
+          ctx.globalAlpha = e.alpha; ctx.fillStyle = e.col;
+          ctx.beginPath(); ctx.ellipse(ex, ey, 2 * e.r, 2 * e.r * bl + 0.01, 0, 0, TAU); ctx.fill();
+        }
+        ctx.globalAlpha = 1;
+      });
+      ctx.drawImage(st.ug, 0, top, s.w, st.band);                  // undergrowth in front of the eyes
+    });
+  }
+  eyesScene('fxEyesReach');
+  eyesScene('fxEyesEnquire');
+
+})();
+</script>
+<script>window.W3D_SUFFIX = '.wasm';</script><!-- artifact-only -->
+<!-- wild3d:start -->
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module">
+/* Whispering Willows: live 3D wildlife scenes (three.js r170).
+   One shared render loop; a scene builds only when it comes near the viewport,
+   renders only while visible, and stops entirely when the visitor pauses it or prefers reduced motion. */
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { RGBELoader } from 'three/addons/loaders/RGBELoader.js';
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+import { clone as cloneSkinned } from 'three/addons/utils/SkeletonUtils.js';
+
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const small = Math.min(screen.width, screen.height, innerWidth) < 700;
+const U = { time: { value: 0 } };
+/* the artifact host only serves known file types, so its copy of the models carries an extra suffix */
+const SUFFIX = window.W3D_SUFFIX || '';
+const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
+const cache = {};
+const model = n => (cache[n] = cache[n] || loader.loadAsync('models/' + n + '.glb' + SUFFIX).catch(e => { delete cache[n]; throw e; }));
+let hdrP;
+const hdr = () => (hdrP = hdrP || new RGBELoader().loadAsync('models/rainforest_512.hdr' + SUFFIX).catch(e => { hdrP = null; throw e; }));
+/* each scene starts at the moment its poster still was rendered, so the crossfade lines up */
+const START = { herd: 0.6 };
+
+/* deterministic random so every visitor sees the same forest */
+let seed = 7;
+const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+const rr = (a, b) => a + rnd() * (b - a);
+
+/* ---------- shared materials and textures ---------- */
+function canvasTex(w, h, paint, repeat) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h; paint(c.getContext('2d'), w, h);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
+  if (repeat) { t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(repeat, repeat); }
+  return t;
+}
+function leafLitter(x, w, h) {
+  x.fillStyle = '#3a3324'; x.fillRect(0, 0, w, h);
+  for (let i = 0; i < 6500; i++) {
+    const r = rr(1.5, 7);
+    x.fillStyle = `hsla(${rr(20, 75)},${rr(18, 45)}%,${rr(9, 26)}%,${rr(0.25, 0.7)})`;
+    x.beginPath(); x.ellipse(rnd() * w, rnd() * h, r, r * rr(0.3, 0.6), rnd() * 3.2, 0, 6.3); x.fill();
+  }
+}
+function bark(x, w, h) {
+  x.fillStyle = '#463a30'; x.fillRect(0, 0, w, h);
+  for (let i = 0; i < 260; i++) {
+    x.fillStyle = `rgba(${rr(20, 90)},${rr(18, 70)},${rr(14, 55)},${rr(0.2, 0.55)})`;
+    x.fillRect(rnd() * w, 0, rr(1, 4), h);
+  }
+  for (let i = 0; i < 120; i++) { x.fillStyle = `rgba(90,110,70,${rr(0.05, 0.25)})`; x.fillRect(rnd() * w, rnd() * h, rr(4, 14), rr(10, 60)); }
+}
+function softDot(x, w) {
+  const g = x.createRadialGradient(w / 2, w / 2, 0, w / 2, w / 2, w / 2);
+  g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(0.35, 'rgba(255,255,255,0.45)'); g.addColorStop(1, 'rgba(255,255,255,0)');
+  x.fillStyle = g; x.fillRect(0, 0, w, w);
+}
+function shaftTex(x, w, h) {
+  const g = x.createLinearGradient(0, 0, 0, h); g.addColorStop(0, 'rgba(255,255,255,0.9)'); g.addColorStop(1, 'rgba(255,255,255,0)');
+  x.fillStyle = g; x.fillRect(0, 0, w, h);
+  x.globalCompositeOperation = 'destination-in';     // soften the sides
+  const hg = x.createLinearGradient(0, 0, w, 0); hg.addColorStop(0, 'rgba(0,0,0,0)'); hg.addColorStop(0.5, '#000'); hg.addColorStop(1, 'rgba(0,0,0,0)');
+  x.fillStyle = hg; x.fillRect(0, 0, w, h); x.globalCompositeOperation = 'source-over';
+}
+function dapple(x, w) {
+  x.fillStyle = '#000'; x.fillRect(0, 0, w, w);
+  for (let i = 0; i < 70; i++) {
+    const r = rr(6, 26), cx = rnd() * w, cy = rnd() * w; const g = x.createRadialGradient(cx, cy, 0, cx, cy, r);
+    g.addColorStop(0, 'rgba(255,240,210,1)'); g.addColorStop(1, 'rgba(255,240,210,0)'); x.fillStyle = g; x.beginPath(); x.arc(cx, cy, r, 0, 6.3); x.fill();
+  }
+}
+
+/* wind sway for foliage, with the time uniform shared by every scene */
+function sway(mat, amp) {
+  if (mat.userData.amp) { mat.userData.amp.value = amp; return; }
+  mat.userData.amp = { value: amp };
+  mat.customProgramCacheKey = () => 'sway';           // every swaying material of a kind shares one program
+  mat.onBeforeCompile = sh => {
+    sh.uniforms.uTime = U.time; sh.uniforms.uAmp = mat.userData.amp;
+    sh.vertexShader = 'uniform float uTime; uniform float uAmp;\n' + sh.vertexShader.replace('#include <begin_vertex>', `#include <begin_vertex>
+      vec4 wpo = modelMatrix * vec4(0.0, 0.0, 0.0, 1.0);
+      #ifdef USE_INSTANCING
+        wpo = modelMatrix * instanceMatrix * vec4(0.0, 0.0, 0.0, 1.0);
+      #endif
+      float hh = max(position.y, 0.0); float ph = wpo.x * 0.43 + wpo.z * 0.31;
+      transformed.x += sin(uTime * 1.25 + ph) * uAmp * hh * hh;
+      transformed.z += cos(uTime * 0.95 + ph * 1.7) * uAmp * 0.6 * hh * hh;`);
+  };
+}
+
+/* ---------- forest building blocks ---------- */
+function skyDome(top, hor, bot, sunDir, sunCol, glow) {
+  const m = new THREE.ShaderMaterial({
+    side: THREE.BackSide, depthWrite: false, fog: false, toneMapped: false,
+    uniforms: { top: { value: new THREE.Color(top) }, hor: { value: new THREE.Color(hor) }, bot: { value: new THREE.Color(bot) },
+      sunDir: { value: sunDir.clone().normalize() }, sunCol: { value: new THREE.Color(sunCol) }, glow: { value: glow } },
+    vertexShader: 'varying vec3 vP; void main(){ vP = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+    fragmentShader: `uniform vec3 top, hor, bot, sunCol, sunDir; uniform float glow; varying vec3 vP;
+      void main(){ float h = vP.y; vec3 c = h > 0.0 ? mix(hor, top, pow(clamp(h, 0.0, 1.0), 0.55)) : mix(hor, bot, pow(clamp(-h, 0.0, 1.0), 0.35));
+        float s = max(dot(vP, sunDir), 0.0); c += sunCol * (pow(s, 6.0) * 0.4 + pow(s, 64.0) * 0.6) * glow;
+        gl_FragColor = vec4(c, 1.0);
+        #include <colorspace_fragment>
+      }`,
+  });
+  const d = new THREE.Mesh(new THREE.SphereGeometry(300, 32, 16), m); d.renderOrder = -1; return d;
+}
+
+let litter;
+function ground(size, rep) {
+  if (!litter) litter = canvasTex(512, 512, leafLitter);      // painted once, shared by every scene
+  const map = litter.clone(); map.wrapS = map.wrapT = THREE.RepeatWrapping; map.repeat.set(rep, rep);
+  const g = new THREE.Mesh(new THREE.PlaneGeometry(size, size, 1, 1),
+    new THREE.MeshStandardMaterial({ map, roughness: 0.97, metalness: 0, color: 0xb8b0a0 }));
+  g.rotation.x = -Math.PI / 2; g.receiveShadow = true; return g;
+}
+
+function trunks(n, area, avoid, height) {
+  const geo = new THREE.CylinderGeometry(0.13, 0.24, height, 9, 4, true); geo.translate(0, height / 2 - 0.3, 0);
+  const mat = new THREE.MeshStandardMaterial({ map: canvasTex(128, 512, bark), roughness: 0.95, color: 0x8f877c });
+  mat.map.wrapS = THREE.RepeatWrapping; mat.map.repeat.set(2, 1);
+  const im = new THREE.InstancedMesh(geo, mat, n), M = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler();
+  for (let i = 0; i < n; i++) {
+    let x, z; do { x = rr(area[0], area[1]); z = rr(area[2], area[3]); } while (avoid(x, z));
+    const s = rnd() < 0.2 ? rr(1.8, 2.8) : rr(0.5, 1.4); e.set(rr(-0.09, 0.09), rnd() * 6.3, rr(-0.09, 0.09));
+    M.compose(new THREE.Vector3(x, 0, z), q.setFromEuler(e), new THREE.Vector3(s, rr(0.85, 1.25), s)); im.setMatrixAt(i, M);
+  }
+  im.castShadow = false; im.receiveShadow = true; return im;
+}
+
+function bamboo(clumps, area, avoid) {
+  const geo = new THREE.CylinderGeometry(0.045, 0.06, 1, 6, 1, true); geo.translate(0, 0.5, 0);
+  const mat = new THREE.MeshStandardMaterial({ color: 0x9aa078, roughness: 0.8, map: canvasTex(16, 256, (x, w, h) => {
+    x.fillStyle = '#8a9655'; x.fillRect(0, 0, w, h);
+    for (let y = 0; y < h; y += 28) { x.fillStyle = 'rgba(40,45,20,0.6)'; x.fillRect(0, y, w, 3); }
+  }) });
+  sway(mat, 0.0016);
+  const per = 16, im = new THREE.InstancedMesh(geo, mat, clumps * per), M = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler();
+  let k = 0;
+  for (let c = 0; c < clumps; c++) {
+    let x, z; do { x = rr(area[0], area[1]); z = rr(area[2], area[3]); } while (avoid(x, z));
+    for (let i = 0; i < per; i++) {
+      const a = rnd() * 6.3, lean = rr(0.15, 0.45), h = rr(5, 9);
+      e.set(Math.cos(a) * lean, 0, Math.sin(a) * lean);
+      M.compose(new THREE.Vector3(x + Math.cos(a) * rr(0, 0.5), 0, z + Math.sin(a) * rr(0, 0.5)), q.setFromEuler(e), new THREE.Vector3(rr(0.8, 1.3), h, rr(0.8, 1.3)));
+      im.setMatrixAt(k++, M);
+    }
+  }
+  return im;
+}
+
+/* scatter a loaded glTF (all its meshes) as instanced copies */
+function scatter(gltfScene, placements, opts = {}) {
+  const grp = new THREE.Group(); gltfScene.updateMatrixWorld(true);
+  const meshes = []; gltfScene.traverse(o => { if (o.isMesh) meshes.push(o); });
+  const M = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler();
+  meshes.forEach(src => {
+    const mat = src.material.clone(); if (opts.sway) sway(mat, opts.sway);
+    if (opts.tint) mat.color.multiply(new THREE.Color(opts.tint));
+    mat.envMapIntensity = opts.env ?? 0.8;
+    const im = new THREE.InstancedMesh(src.geometry, mat, placements.length);
+    placements.forEach((p, i) => {
+      e.set(p.tilt || 0, p.ry || 0, 0);
+      M.compose(new THREE.Vector3(p.x, p.y || 0, p.z), q.setFromEuler(e), new THREE.Vector3(p.s, p.s, p.s)).multiply(src.matrixWorld);
+      im.setMatrixAt(i, M);
+    });
+    im.castShadow = !!opts.cast; im.receiveShadow = true; im.frustumCulled = false; grp.add(im);
+  });
+  return grp;
+}
+
+function shafts(n, color, area, tilt, opacity) {
+  const tex = canvasTex(64, 256, shaftTex); const grp = new THREE.Group();
+  for (let i = 0; i < n; i++) {
+    const m = new THREE.MeshBasicMaterial({ map: tex, color, transparent: true, opacity: opacity * rr(0.5, 1), blending: THREE.AdditiveBlending, depthWrite: false, fog: false, side: THREE.DoubleSide });
+    const p = new THREE.Mesh(new THREE.PlaneGeometry(rr(1.2, 3.2), 26), m);
+    p.position.set(rr(area[0], area[1]), 11, rr(area[2], area[3])); p.rotation.set(0, rr(-0.3, 0.3), tilt + rr(-0.05, 0.05));
+    p.userData.base = m.opacity; p.userData.ph = rnd() * 6.3; grp.add(p);
+  }
+  grp.userData.tick = t => grp.children.forEach(p => { p.material.opacity = p.userData.base * (0.65 + 0.35 * Math.sin(t * 0.35 + p.userData.ph)); });
+  return grp;
+}
+
+function motes(n, box, color, size, opacity) {
+  const g = new THREE.BufferGeometry(), pos = new Float32Array(n * 3), ph = new Float32Array(n);
+  for (let i = 0; i < n; i++) { pos[i * 3] = rr(box[0], box[1]); pos[i * 3 + 1] = rr(box[2], box[3]); pos[i * 3 + 2] = rr(box[4], box[5]); ph[i] = rnd() * 6.3; }
+  g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setAttribute('ph', new THREE.BufferAttribute(ph, 1));
+  const m = new THREE.PointsMaterial({ map: canvasTex(64, 64, softDot), color, size, transparent: true, opacity, depthWrite: false, blending: THREE.AdditiveBlending, sizeAttenuation: true, fog: false });
+  m.onBeforeCompile = sh => {
+    sh.uniforms.uTime = U.time;
+    sh.vertexShader = 'uniform float uTime; attribute float ph;\n' + sh.vertexShader.replace('#include <begin_vertex>',
+      '#include <begin_vertex>\n transformed += vec3(sin(uTime*0.21+ph)*0.35, sin(uTime*0.17+ph*2.1)*0.25, cos(uTime*0.19+ph)*0.3);');
+  };
+  const p = new THREE.Points(g, m); p.frustumCulled = false; return p;
+}
+
+/* an animated glTF character.
+   bones: { 'name prefix': scale } resizes parts of the skeleton after every animation step,
+   e.g. smaller ears turn the African-bodied elephant model into an Asian one. */
+async function creature(name, { scale = 1, clip = 0, timeScale = 1, sub, strip, tint, env = 1, tusks = true, bones } = {}) {
+  const g = await model(name);
+  const obj = cloneSkinned(g.scene); obj.scale.setScalar(scale);
+  obj.traverse(o => {
+    if (o.isMesh) {
+      o.castShadow = true; o.receiveShadow = true; o.frustumCulled = false;
+      o.material = o.material.clone(); o.material.envMapIntensity = env;
+      if (tint && o.material.map) o.material.color.multiply(new THREE.Color(tint));
+      const m = o.material;
+      if (/SKIN/i.test(m.name)) { m.metalness = 0; m.roughness = 0.92; }      // hide, not bronze
+      if (m.transparent && m.opacity === 0) { o.visible = false; o.castShadow = false; }
+      /* most Asian elephant cows are tuskless: their tusks shrink to the small "tushes" at the lip */
+      if (!tusks && o.morphTargetDictionary && 'tush' in o.morphTargetDictionary) o.morphTargetInfluences[o.morphTargetDictionary.tush] = 1;
+    }
+  });
+  const mixer = new THREE.AnimationMixer(obj);
+  let c = g.animations[clip];
+  if (sub) c = THREE.AnimationUtils.subclip(c, c.name + '-sub', sub[0], sub[1], 30);
+  if (strip) { c = c.clone(); c.tracks = c.tracks.filter(t => !strip(t)); }
+  if (bones) {
+    /* resize bones inside this creature's own copy of the clip; a bone the clip does not scale is resized once */
+    c = c.clone(); const done = new Set();
+    for (const t of c.tracks) {
+      const [bn, prop] = t.name.split('.'); const k = Object.keys(bones).find(p => bn.startsWith(p));
+      if (k && prop === 'scale') { t.values = t.values.map(v => v * bones[k]); done.add(bn); }
+    }
+    obj.traverse(o => { const k = Object.keys(bones).find(p => o.name.startsWith(p)); if (o.isBone && k && !done.has(o.name)) o.scale.multiplyScalar(bones[k]); });
+  }
+  const action = mixer.clipAction(c); action.timeScale = timeScale; action.play();
+  mixer.setTime(rnd() * c.duration);
+  const holder = new THREE.Group(); holder.add(obj);
+  return { holder, obj, mixer, clip: c };
+}
+
+/* the elephant model is life-size and its walk covers 1.23 m a second, so this keeps the feet planted */
+const WALK = 1.23;
+const ASIAN = { 'DEF-ear_root': 0.6 };                     // Asian elephants have much smaller ears
+const CALF = { 'DEF-ear_root': 0.6, 'DEF-head': 1.16, 'DEF-trunk_01': 0.84 };   // a calf's head is big for its body, its trunk short
+const elephant = (sc, speed, o = {}) => creature('elephant', { scale: sc, timeScale: speed / (WALK * sc), bones: ASIAN, ...o });
+
+/* ---------- the scene: the full-width elephant herd band (the wildlife reels are photographs) ---------- */
+const SCENES = {
+  /* full-width band: a herd crossing a misty clearing at dusk, crows overhead */
+  async herd(S) {
+    const sunDir = new THREE.Vector3(-0.9, 0.18, -0.55);
+    S.scene.add(skyDome('#5d6157', '#d8b98f', '#6e6450', sunDir, '#ffcf8a', 1));
+    S.scene.fog = new THREE.FogExp2(new THREE.Color('#bfa483'), 0.034);
+    S.scene.add(new THREE.HemisphereLight(0xf2d6ae, 0x2f3524, 0.7));
+    const sun = new THREE.DirectionalLight(0xffc98a, 2.6); sun.position.copy(sunDir).multiplyScalar(30); sun.castShadow = true;
+    Object.assign(sun.shadow.camera, { left: -16, right: 16, top: 10, bottom: -6, near: 1, far: 80 }); sun.shadow.mapSize.set(small ? 512 : 1024, small ? 512 : 1024); sun.shadow.bias = -0.0006; sun.shadow.radius = 4;
+    S.scene.add(sun);
+    S.scene.add(ground(240, 60));
+    S.scene.add(trunks(small ? 50 : 80, [-60, 60, -70, -8], (x, z) => false, 18));
+    S.scene.add(trunks(10, [-26, 26, 5, 9], (x, z) => Math.abs(x) < 7, 18));
+    const [fern, fernLo, shrub, rock] = await Promise.all([model('fern_02'), model('fern_lo'), model('shrub_lo'), model('rock_lo')]);
+    const fp = [], fb = [], sp = [], rp = [];
+    for (let i = 0; i < (small ? 34 : 60); i++) { const z = rr(1.6, 7.5); fp.push({ x: rr(-12.5, 12.5), z, s: rr(1.1, 2.2), ry: rnd() * 6.3 }); }
+    for (let i = 0; i < (small ? 40 : 70); i++) fb.push({ x: rr(-18, 18), z: rr(-12, -4.6), s: rr(1.4, 2.6), ry: rnd() * 6.3 });
+    for (let i = 0; i < (small ? 40 : 80); i++) sp.push({ x: rr(-26, 26), z: rr(-22, -5.5), s: rr(2.2, 4.2), ry: rnd() * 6.3 });
+    for (let i = 0; i < 7; i++) rp.push({ x: rr(-20, 20), z: rr(0.5, 5), s: rr(0.22, 0.45), ry: rnd() * 6.3 });
+    S.scene.add(scatter(fern.scene, fp, { sway: 0.05, env: 0.6 }), scatter(fernLo.scene, fb, { sway: 0.05, env: 0.6 }), scatter(shrub.scene, sp, { sway: 0.025, env: 0.5 }), scatter(rock.scene, rp, { env: 0.5 }),
+      bamboo(small ? 8 : 14, [-30, 30, -26, -10], () => false));
+    S.scene.add(shafts(7, 0xffd29a, [-18, 14, -18, -6], -0.55, 0.09));
+    S.scene.add(motes(small ? 120 : 260, [-16, 16, 0.3, 6, -6, 6], 0xffe2b0, 0.08, 0.55));
+
+    /* the herd: a tusker, a cow and a calf that keeps pace with its mother; another cow grazes further back */
+    const units = [
+      { name: 'lead', scale: 0.83, z: -1.6, x0: -2.5 },
+      { name: 'mother', scale: 0.79, z: -3.6, x0: 6.5 },
+      { name: 'calf', scale: 0.4, z: -2.0, x0: 7.9 },
+    ];
+    const SPEED = 1.05; // metres a second, a calm walk
+    for (const u of units) {
+      const c = await elephant(u.scale, SPEED, { tint: '#ddd6cc', tusks: u.name === 'lead', bones: u.name === 'calf' ? CALF : ASIAN });
+      c.holder.rotation.y = -Math.PI / 2; c.holder.position.set(u.x0, 0.0, u.z);
+      Object.assign(u, c); S.scene.add(c.holder); S.mixers.push(c.mixer);
+    }
+    const grazer = await elephant(0.78, 0, { clip: 1, timeScale: 0.9, tint: '#d4cdc2', tusks: false });
+    grazer.holder.position.set(small ? 3.2 : 5.4, 0, -8.5); grazer.holder.rotation.y = 0.75;
+    S.scene.add(grazer.holder); S.mixers.push(grazer.mixer);
+    const crows = [];
+    for (let i = 0; i < 2; i++) {
+      const c = await creature('crow', { scale: 0.012, sub: [246, 300], timeScale: 1 });
+      c.holder.rotation.y = -Math.PI / 2; S.scene.add(c.holder); S.mixers.push(c.mixer);
+      crows.push({ ...c, off: i * 9 + 3, y: rr(6.5, 8.5), z: rr(-14, -9) });
+    }
+    S.frame = (aspect) => {
+      const W = aspect > 1.6 ? 21 : aspect > 1.1 ? 15 : 9.5, d = 15;
+      S.camera.fov = THREE.MathUtils.clamp(2 * Math.atan(W / (2 * d * aspect)) * 180 / Math.PI, 20, 62);
+      S.camera.position.set(0, aspect < 1 ? 2.1 : 1.7, d); S.half = W / 2;
+    };
+    S.update = (dt, t) => {
+      const lim = S.half + 7;
+      for (const u of units) {
+        const x = THREE.MathUtils.euclideanModulo(u.x0 - SPEED * t + lim, 2 * lim) - lim;
+        u.holder.position.x = x;
+      }
+      crows.forEach(c => {
+        const x = THREE.MathUtils.euclideanModulo(lim + 10 - 7 * (t + c.off), 2 * (lim + 10)) - (lim + 10);
+        c.holder.position.set(x, c.y + Math.sin(t * 0.8 + c.off) * 0.4, c.z);
+      });
+      S.camera.position.x = Math.sin(t * 0.11) * 0.35; S.camera.lookAt(0, 1.55, -2);
+    };
+  },
+};
+
+/* ---------- host management ----------
+   One WebGL renderer serves every scene: shaders compile once, textures upload once.
+   Each scene renders into the top-left of the shared drawing buffer and is copied into its own canvas. */
+const hosts = [];
+let R = null, envTex = null, bufW = 0, bufH = 0;
+const MAXDPR = small ? 1.5 : 1.75, MAXPX = small ? 0.6e6 : 1.3e6;
+async function makeEnv() { const pm = new THREE.PMREMGenerator(R); envTex = pm.fromEquirectangular(await hdr()).texture; pm.dispose(); }
+function renderer() {
+  if (R) return R;
+  R = new THREE.WebGLRenderer({ antialias: (devicePixelRatio || 1) < 1.5, powerPreference: 'high-performance' });
+  R.debug.checkShaderErrors = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+  R.outputColorSpace = THREE.SRGBColorSpace; R.toneMapping = THREE.ACESFilmicToneMapping; R.toneMappingExposure = 1.0;
+  R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap; R.setPixelRatio(1); R.setScissorTest(true);
+  R.domElement.addEventListener('webglcontextlost', e => {
+    e.preventDefault();
+    hosts.forEach(S => { S.ready = false; S.el.classList.remove('live'); if (S.btn) S.btn.hidden = true; });
+  });
+  R.domElement.addEventListener('webglcontextrestored', async () => {
+    try {
+      await makeEnv(); bufW = bufH = 0;
+      for (const S of hosts) {
+        if (S.cv) { S.scene.environment = envTex; S.ready = true; if (S.btn) S.btn.hidden = false; resize(S); S.el.classList.add('live'); }
+        else if (S.built) { S.built = false; build(S); }
+      }
+      kick();
+    } catch (err) { console.warn(err); }
+  });
+  return R;
+}
+function makeHost(el) {
+  const kind = el.dataset.scene, box = el.closest('.reel, .herd-band');
+  const btn = box && box.querySelector('.vid-toggle');
+  const S = { el, kind, btn, scene: new THREE.Scene(), camera: new THREE.PerspectiveCamera(35, 1.6, 0.03, 400), mixers: [], t: 0,
+    paused: reduce, vis: false, ready: false, built: false, q: 1, dpr: 1, dw: 0, dh: 0 };
+  hosts.push(S);
+  if (btn) {
+    setBtn(S);
+    /* with reduced motion nothing loads until the visitor asks for it */
+    btn.addEventListener('click', () => { S.paused = !S.paused; setBtn(S); if (!S.paused) { build(S); kick(); } });
+  }
+  return S;
+}
+function setBtn(S) {
+  if (!S.btn) return;
+  S.btn.setAttribute('aria-pressed', S.paused ? 'true' : 'false');
+  S.btn.setAttribute('aria-label', S.btn.getAttribute('aria-label').replace(/^(Pause|Play)/, S.paused ? 'Play' : 'Pause'));
+}
+let queue = Promise.resolve();
+function build(S) { if (S.built) return; S.built = true; queue = queue.then(() => buildNow(S)); }
+async function buildNow(S) {
+  try {
+    const r = renderer();
+    if (!envTex) await makeEnv();
+    S.scene.environment = envTex; S.scene.environmentIntensity = 0.55;
+    if (!S.update) await SCENES[S.kind](S);
+    if (!S.cv) {
+      S.cv = document.createElement('canvas'); S.cv.setAttribute('aria-hidden', 'true'); S.ctx = S.cv.getContext('2d', { alpha: false });
+      S.el.appendChild(S.cv);
+      new ResizeObserver(() => resize(S)).observe(S.el);
+    }
+    resize(S);
+    S.t = START[S.kind] || 0; S.mixers.forEach(m => m.setTime(S.t)); S.update(0, S.t);
+    /* compile shaders without blocking where the browser allows it; never wait forever */
+    await Promise.race([r.compileAsync(S.scene, S.camera), new Promise(res => setTimeout(res, 5000))]);
+    if (r.getContext().isContextLost()) { S.built = false; return; }
+    S.ready = true;
+    draw(S);                                   // one still frame, always
+    requestAnimationFrame(() => S.el.classList.add('live'));
+    kick();
+  } catch (err) {
+    console.warn('3D scene unavailable, keeping the still image', err);
+    S.built = false;
+    if (S.btn) S.btn.hidden = true;
+  }
+}
+function resize(S) {
+  const w = S.el.clientWidth, h = S.el.clientHeight; if (!w || !h) return;
+  S.dpr = Math.min(MAXDPR * S.q, devicePixelRatio || 1, Math.sqrt(MAXPX / (w * h)));
+  S.dw = Math.round(w * S.dpr); S.dh = Math.round(h * S.dpr);
+  if (S.cv) { S.cv.width = S.dw; S.cv.height = S.dh; }
+  S.camera.aspect = w / h; S.frame && S.frame(w / h); S.camera.updateProjectionMatrix();
+  if (S.ready) { S.update(0, S.t); draw(S); }
+}
+function draw(S) {
+  const r = R; if (!r || !S.dw || !S.dh || !S.ready) return;
+  if (S.dw > bufW || S.dh > bufH) { bufW = Math.max(bufW, S.dw); bufH = Math.max(bufH, S.dh); r.setSize(bufW, bufH, false); }
+  const y = bufH - S.dh;                       // three's viewport origin is bottom-left
+  r.setViewport(0, y, S.dw, S.dh); r.setScissor(0, y, S.dw, S.dh);
+  U.time.value = S.t;                          // foliage and motes follow this scene's own clock
+  r.render(S.scene, S.camera);
+  S.ctx.drawImage(r.domElement, 0, 0, S.dw, S.dh, 0, 0, S.dw, S.dh);
+}
+
+/* the display's own frame interval, so a 30 Hz battery-saver cap does not read as "slow" */
+let base = 0;
+{ const probe = []; let t0 = performance.now(); const p = t => { probe.push(t - t0); t0 = t; if (probe.length < 20) requestAnimationFrame(p); else base = probe.sort((a, b) => a - b)[10] / 1000; }; requestAnimationFrame(p); }
+let running = false, last = 0, slow = 0;
+function kick() { if (!running) { running = true; last = performance.now(); requestAnimationFrame(loop); } }
+function loop(now) {
+  const raw = (now - last) / 1000, dt = Math.min(raw, 0.05); last = now;
+  let any = false;
+  for (const S of hosts) {
+    if (!S.ready || !S.vis || S.paused || document.hidden) continue;
+    any = true; S.t += dt;
+    S.mixers.forEach(m => m.update(dt)); S.update(dt, S.t);
+    draw(S);
+  }
+  /* frames that take half again the display interval are slow; after ~1s of them, render fewer pixels */
+  if (any && base) {
+    if (raw > base * 1.5 && raw < 0.25) {
+      if (++slow > 45) {
+        slow = 0;
+        const S = hosts.filter(h => h.ready && h.vis && !h.paused).sort((a, b) => b.dw * b.dh - a.dw * a.dh)[0];
+        if (S && S.q > 0.55) { S.q = Math.max(0.5, S.q - 0.15); resize(S); }
+      }
+    } else slow = Math.max(0, slow - 1);
+  }
+  if (any) requestAnimationFrame(loop); else running = false;
+}
+
+const els = Array.prototype.slice.call(document.querySelectorAll('.w3d[data-scene]'));
+if (els.length) {
+  const ok = !!(window.WebGL2RenderingContext || window.WebGLRenderingContext);
+  const list = els.map(makeHost);
+  if (ok) {
+    list.forEach(S => { if (S.btn) S.btn.hidden = false; });   // buttons only appear once the 3D code is here
+    if (!reduce) {
+      const near = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { near.unobserve(e.target); build(list[els.indexOf(e.target)]); } }), { rootMargin: '1400px 0px' });
+      els.forEach(el => near.observe(el));
+      /* on a desktop with a good connection, prepare the herd while the visitor reads the top of the page */
+      const conn = navigator.connection;
+      const eager = !small && !(conn && (conn.saveData || /(^|-)(2g|3g)$/.test(conn.effectiveType || '')));
+      const idle = window.requestIdleCallback || (f => setTimeout(f, 1200));
+      if (eager) addEventListener('load', () => idle(() => build(list[0]), { timeout: 2500 }));
+    }
+    const vis = new IntersectionObserver(es => es.forEach(e => { const S = list[els.indexOf(e.target)]; S.vis = e.isIntersecting; if (S.vis) kick(); }), { rootMargin: '60px 0px' });
+    els.forEach(el => vis.observe(el));
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) kick(); });
+    /* zooming or moving to another screen changes the pixel ratio */
+    const watchDpr = () => matchMedia(`(resolution: ${devicePixelRatio}dppx)`).addEventListener('change', () => { list.forEach(resize); watchDpr(); }, { once: true });
+    watchDpr();
+  }
+  /* test and poster hooks */
+  window.__wild3d = { hosts: list, renderer: () => R,
+    still(kind, scale, t) {
+      const S = list.find(h => h.kind === kind), w = S.el.clientWidth, h = S.el.clientHeight;
+      S.dpr = scale; S.dw = Math.round(w * scale); S.dh = Math.round(h * scale); S.cv.width = S.dw; S.cv.height = S.dh;
+      S.t = t; S.mixers.forEach(m => m.setTime(t)); S.update(0, t); draw(S);
+      const url = S.cv.toDataURL('image/jpeg', 0.8); resize(S); return url;
+    } };
+}
+</script>
+<!-- wild3d:end -->

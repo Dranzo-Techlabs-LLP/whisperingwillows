@@ -1,0 +1,13 @@
+# local tool settings and test output
+.claude/
+.playwright-mcp/
+site/screenshots/
+
+# build output
+dist/
+
+# Python / OS clutter
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

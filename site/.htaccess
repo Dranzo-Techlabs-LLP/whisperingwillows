@@ -1,0 +1,44 @@
+# Whispering Willows: settings for Apache / LiteSpeed (cPanel hosting)
+
+# Serve the static homepage first (an old WordPress index.php must not win)
+DirectoryIndex index.html
+
+# Always use HTTPS (turn on AutoSSL in cPanel first, or this will loop on a site without a certificate)
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+# File types the 3D elephant scene needs
+<IfModule mod_mime.c>
+  AddType model/gltf-binary .glb
+  AddType image/vnd.radiance .hdr
+  AddType text/javascript .js .mjs
+</IfModule>
+
+# Compress text files
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json image/svg+xml
+</IfModule>
+
+# Cache images and models for a month; always re-check the page itself
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault "access plus 1 hour"
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType model/gltf-binary "access plus 30 days"
+  ExpiresByType image/vnd.radiance "access plus 30 days"
+</IfModule>
+
+# Development files never need to be public
+<FilesMatch "\.(py|md|zip)$|^whispering-willows\.html$|^wild3d\.module\.js$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+</FilesMatch>
+
+Options -Indexes

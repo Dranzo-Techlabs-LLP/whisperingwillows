@@ -1,0 +1,8 @@
+# cPanel "Git Version Control" deployment: copies only the public website files into public_html.
+# Run `python site/build_index.py` and commit before deploying, so site/index.html is current.
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=$HOME/public_html/
+    - /bin/cp -f site/index.html site/.htaccess $DEPLOYPATH
+    - /bin/cp -R site/img site/models $DEPLOYPATH
