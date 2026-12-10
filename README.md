@@ -29,17 +29,18 @@ Python 3 is the only tool you need. three.js loads from the jsDelivr CDN.
 
 The site runs as a Cloudflare Worker that only serves static files, which is free. `wrangler.jsonc` points it at `site/`, `site/.assetsignore` keeps development files private, and `site/_headers` sets caching. After setup, every push to the connected branch updates the site.
 
-### 1. Put the site online (a test address, nothing existing changes)
+### 1. Where it runs and how it updates
 
-1. Sign in at https://dash.cloudflare.com/ (create a free account if needed).
-2. Go to **Workers & Pages → Create application → GitHub** and authorise Cloudflare. Adding its GitHub app to Dranzo-Techlabs-LLP needs an owner of that organisation. Give it access to the `whisperingwillows` repository only.
-3. Select `whisperingwillows` and check these settings:
-   - Project name: `whisperingwillows` (must match `wrangler.jsonc`)
-   - Production branch: `website-rebuild`
-   - Build command: leave empty
-   - Deploy command: `npx wrangler deploy`
-   - Root directory: leave as `/`
-4. Click **Save and Deploy**, then open the `workers.dev` address it gives you and check the site.
+The site is the Worker `polished-morning-56cf`, live at https://whisperingwillows.dranzo.com/. In the Cloudflare dashboard, **Workers & Pages → polished-morning-56cf → Settings → Builds** connects it to this repository:
+
+- Production branch: `website-rebuild`
+- Build command: empty
+- Deploy command: `npx wrangler deploy`
+- Root directory: `/`
+
+Run `python site/build_index.py` before committing page changes: Cloudflare publishes the committed `site/index.html` and does not build it.
+
+To update by hand instead, run `python site/make_deploy_zip.py` and upload `dist/whispering-willows-cloudflare.zip` with the Worker's **New deployment** button.
 
 ### 2. Move whisperingwillows.in (email is on the same domain, so follow the order)
 

@@ -1,7 +1,7 @@
 // Cloudflare hosting: serves the files in site/ as a static website (no server code, no build step).
-// "name" must match the Worker's name in the Cloudflare dashboard, which defaults to the repository name.
+// "name" must match the Worker's name in the Cloudflare dashboard, or the automatic build fails.
 {
-  "name": "whisperingwillows",
+  "name": "polished-morning-56cf",
   "compatibility_date": "2026-12-10",
   "assets": { "directory": "./site" }
 }
