@@ -5,6 +5,7 @@ It first copies wild3d.module.js (the 3D wildlife scenes) into the page between 
 wild3d markers, so edit the module file, not the inlined copy.
 Run:  python site/build_index.py
 """
+import re
 from pathlib import Path
 
 HERE = Path(__file__).parent
@@ -24,7 +25,7 @@ head, body = src.split("<!-- /head -->", 1)
 # the standalone site serves .glb/.hdr directly
 body = body.replace("<script>window.W3D_SUFFIX = '.wasm';</script><!-- artifact-only -->\n", "", 1)
 head = head.replace("<title>Whispering Willows</title>", f"<title>{SEO_TITLE}</title>", 1)
-head = head.replace('<meta name="claude:viewport-fit-sides" content="cover">\n', "", 1)
+head = re.sub(r'<meta name="claude:[^>]*>\n', "", head)   # tags only the hosted preview uses
 
 # move the <style> block into <head> so the page paints styled on first frame
 style_start = body.index("<style>")
@@ -38,7 +39,8 @@ out = f"""<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0F1814">
-<link rel="icon" href="img/logo.png">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 {head.strip()}
 {style}
 </head>

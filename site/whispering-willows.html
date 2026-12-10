@@ -1,4 +1,5 @@
 <title>Whispering Willows</title>
+<meta name="claude:search" content="Website for Whispering Willows, a small estate stay near Mudumalai in the Nilgiris. Shows the rooms and tents, the estate, wildlife photos and an animated 3D elephant herd, a gallery and directions. Visitors send a booking enquiry on WhatsApp. Dark forest greens with serif headings; a resort or hotel landing page.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Estate resort at Cheenakolly, Mudumalai, Nilgiris: luxury tents, a suite and family rooms among plantations by the tiger reserve. Enquire on WhatsApp.">
 <link rel="canonical" href="https://whisperingwillows.in/">
@@ -92,7 +93,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth; scroll-padding-top: 28px; -webkit-text-size-adjust: 100%; }  /* jumps stop early enough that the bar never covers a heading */
 body {
   margin: 0;
   background: var(--night);
@@ -186,22 +187,25 @@ p { margin: 0; text-wrap: pretty; }
 .nav {
   position: fixed; z-index: 50; left: 0; right: 0; top: 0;
   padding-top: calc(env(safe-area-inset-top, 0px) + 12px);
-  padding-left: max(16px, env(safe-area-inset-left, 0px));
-  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-left: max(var(--gutter), env(safe-area-inset-left, 0px));    /* same edges as the content below */
+  padding-right: max(var(--gutter), env(safe-area-inset-right, 0px));
   pointer-events: none;
 }
 .nav-bar {
   pointer-events: auto;
-  max-width: calc(var(--maxw) + 40px); margin-inline: auto;
+  max-width: var(--maxw); margin-inline: auto;
   display: flex; align-items: center; gap: 18px;
-  padding: 5px 8px 5px 16px; border-radius: 999px;
+  padding: 5px 22px 5px 5px; border-radius: 999px;
 }
-.nav-logo img { height: 50px; width: auto; }
+/* the round emblem nests in the bar's rounded end: same gap above, below and beside it (5px + 1px border) */
+.nav-logo { display: flex; align-items: center; gap: 14px; color: var(--moon); text-decoration: none; border-radius: 999px; }
+.nav-logo img { flex: none; width: 64px; height: 64px; border-radius: 50%; box-shadow: 0 0 0 1px rgb(240 222 170 / 0.5); }
+.nav-name { font-family: var(--f-display); font-size: 1.4rem; line-height: 1; white-space: nowrap; transform: translateY(2px); }
 .nav-links { display: flex; gap: 4px; margin-left: auto; list-style: none; padding: 0; margin-block: 0; }
 .nav-links a { display: block; padding: 10px 13px; border-radius: 999px; text-decoration: none; font-size: 0.95rem; color: var(--moon); transition: background-color 200ms ease; }
 @media (hover: hover) and (pointer: fine) { .nav-links a:hover { background: rgb(236 230 216 / 0.1); } }
-.nav .btn { min-height: 44px; padding: 0.7em 1.15em; }
-@media (max-width: 900px) { .nav-links { display: none; } .nav .btn { margin-left: auto; } }
+@media (max-width: 900px) { .nav-links { display: none; } }
+@media (max-width: 760px) { .nav-bar { padding: 4px 18px 4px 4px; } .nav-logo { gap: 12px; } .nav-logo img { width: 52px; height: 52px; } .nav-name { font-size: 1.28rem; } }
 
 /* ---------- hero ---------- */
 .hero { position: relative; min-height: min(92svh, 900px); display: flex; align-items: flex-end; overflow: hidden; background: var(--night); color: var(--moon); --focus: var(--moon); }
@@ -426,6 +430,8 @@ dialog.lb[open] { animation: lbIn 240ms var(--ease-out); }
 .fireflies i { position: absolute; width: 4px; height: 4px; border-radius: 50%; background: #F5E6A8; box-shadow: 0 0 10px 3px rgb(245 230 168 / 0.55); opacity: 0; animation: glow 7s ease-in-out infinite; }
 @keyframes glow { 0%, 100% { opacity: 0; transform: translate(0, 0); } 45% { opacity: 0.85; } 60% { opacity: 0.85; transform: translate(14px, -10px); } }
 .enquire-grid { position: relative; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(28px, 4vw, 56px); align-items: start; }
+/* 11 wide gutters alone are wider than a 320px phone, so narrow them once these sections stack */
+@media (max-width: 900px) { .wild, .reach, .enquire-grid { column-gap: 12px; } }
 .enquire-copy { grid-column: 1 / span 5; display: grid; gap: 24px; }
 .copy-btn { all: unset; cursor: pointer; font-size: 0.88rem; padding: 8px 12px; min-height: 28px; border-radius: 999px; border: 1px solid rgb(236 230 216 / 0.3); transition: background-color 200ms ease; }
 .copy-btn:focus-visible { outline: 2px solid var(--moon); outline-offset: 2px; }
@@ -527,7 +533,7 @@ dialog.lb[open] { animation: lbIn 240ms var(--ease-out); }
 
 <header class="nav">
   <nav class="nav-bar glass" aria-label="Main">
-    <a class="nav-logo" href="#top" aria-label="Whispering Willows, back to top"><img src="img/logo-white.png" alt="" width="55" height="40"></a>
+    <a class="nav-logo" href="#top" aria-label="Whispering Willows, back to top"><img src="img/logo-badge-240.webp" alt="" width="76" height="76"><span class="nav-name">Whispering Willows</span></a>
     <ul class="nav-links">
       <li><a href="#stays">Stays</a></li>
       <li><a href="#estate">The estate</a></li>
@@ -535,7 +541,6 @@ dialog.lb[open] { animation: lbIn 240ms var(--ease-out); }
       <li><a href="#gallery">Gallery</a></li>
       <li><a href="#getting-here">Getting here</a></li>
     </ul>
-    <a class="btn btn-book" href="#enquire">Enquire</a>
   </nav>
 </header>
 
@@ -798,7 +803,7 @@ dialog.lb[open] { animation: lbIn 240ms var(--ease-out); }
 
 <footer class="foot">
   <div class="wrap foot-grid">
-    <img src="img/logo-white.png" alt="Whispering Willows" width="150" height="109" loading="lazy">
+    <img src="img/logo-badge-480.webp" alt="Whispering Willows" width="150" height="150" loading="lazy">
     <p class="foot-address">Ruby Estate, Mannuvayal, Cheenakolly, Mudumalai, Tamil Nadu 643211</p>
     <ul>
       <li><a href="#stays">Stays</a></li>
