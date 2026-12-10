@@ -13,6 +13,7 @@ A single-page website for Whispering Willows, a small estate stay at Cheenakolly
 | `build_index.py` | Builds `index.html` from the two files above. |
 | `make_deploy_zip.py` | Builds `index.html`, then packs the files the live site needs into `dist/whispering-willows-site.zip`. |
 | `.htaccess` | Web-server settings for cPanel hosting: HTTPS redirect, file types for the 3D models, compression, caching. |
+| `_headers`, `.assetsignore` | Settings for Cloudflare hosting: caching, and which files stay private. |
 | `img/` | Photos, logos, the wildlife photos (`img/wild/`) and the still frames of the herd scene (`img/3d/`). |
 | `models/` | 3D models and lighting for the herd scene. |
 
@@ -23,6 +24,46 @@ A single-page website for Whispering Willows, a small estate stay at Cheenakolly
 3. Check it locally: run `python -m http.server 8765` inside `site/`, then open http://localhost:8765/index.html
 
 Python 3 is the only tool you need. three.js loads from the jsDelivr CDN.
+
+## Hosting on Cloudflare
+
+The site runs as a Cloudflare Worker that only serves static files, which is free. `wrangler.jsonc` points it at `site/`, `site/.assetsignore` keeps development files private, and `site/_headers` sets caching. After setup, every push to the connected branch updates the site.
+
+### 1. Put the site online (a test address, nothing existing changes)
+
+1. Sign in at https://dash.cloudflare.com/ (create a free account if needed).
+2. Go to **Workers & Pages → Create application → GitHub** and authorise Cloudflare. Adding its GitHub app to Dranzo-Techlabs-LLP needs an owner of that organisation. Give it access to the `whisperingwillows` repository only.
+3. Select `whisperingwillows` and check these settings:
+   - Project name: `whisperingwillows` (must match `wrangler.jsonc`)
+   - Production branch: `website-rebuild`
+   - Build command: leave empty
+   - Deploy command: `npx wrangler deploy`
+   - Root directory: leave as `/`
+4. Click **Save and Deploy**, then open the `workers.dev` address it gives you and check the site.
+
+### 2. Move whisperingwillows.in (email is on the same domain, so follow the order)
+
+As of December 2026 the domain's DNS is at `ns29/ns30.myowndns.info`, and the website **and the email** share one server (162.55.6.21). Cloudflare needs to take over DNS, so every email record must be copied first or email stops.
+
+1. In cPanel's **Zone Editor**, save a copy of every DNS record.
+2. If DNSSEC is on at the registrar, turn it off.
+3. In Cloudflare choose **Domains → Onboard a domain**, enter `whisperingwillows.in` and pick the Free plan. Cloudflare imports the records it can find.
+4. Compare with your copy and add anything missing. At least these must be there:
+
+   | Type | Name | Value | Proxy |
+   | --- | --- | --- | --- |
+   | MX | `whisperingwillows.in` | `mail.whisperingwillows.in` | n/a |
+   | A | `mail` | `162.55.6.21` | **DNS only (grey cloud)** |
+   | A | `ftp` | `162.55.6.21` | **DNS only (grey cloud)** |
+   | TXT | `whisperingwillows.in` | the `v=spf1 ...` record | n/a |
+   | TXT | any `_domainkey` or `_dmarc` names | as in cPanel | n/a |
+
+   Cloudflare turns the proxy (orange cloud) on by default, and a proxied mail record breaks email.
+5. At the domain registrar, replace the nameservers with the two Cloudflare shows. Wait until the domain says **Active** (up to 24 hours). The old website keeps working meanwhile.
+6. **Send and receive a test email.** Continue only once it works.
+7. Open the Worker, then **Settings → Domains & Routes → Add → Custom Domain**. Add `whisperingwillows.in`, then `www.whisperingwillows.in`. If Cloudflare says a record already exists, delete only the old website `A`/`AAAA`/`CNAME` record for that exact name. Never delete a mail record.
+8. Under **SSL/TLS → Edge Certificates**, turn on **Always Use HTTPS**.
+9. Check both addresses, test email again, and **keep the old hosting plan running: the email lives there.**
 
 ## Hosting on cPanel
 

@@ -1,0 +1,9 @@
+# Files in site/ that Cloudflare must not publish (same format as .gitignore)
+.assetsignore
+.htaccess
+*.py
+__pycache__/
+screenshots/
+whispering-willows.html
+wild3d.module.js
+credits.html

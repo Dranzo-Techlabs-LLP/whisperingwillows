@@ -11,3 +11,6 @@
 *.js text eol=lf
 *.py text eol=lf
 *.md text eol=lf
+_headers text eol=lf
+.assetsignore text eol=lf
+*.jsonc text eol=lf
