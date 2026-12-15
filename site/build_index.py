@@ -17,6 +17,17 @@ GOOGLE_TAG = """<!-- Google tag (Whispering Willows Google Ads) -->
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>"""
+# Counts taps on any Call (tel:) or WhatsApp (wa.me) link as a Google Ads conversion.
+TAP_TRACKING = """<!-- Google Ads: count Call and WhatsApp taps -->
+<script>
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest && e.target.closest('a[href]');
+    if (!link) return;
+    var label = link.protocol === 'tel:' ? 'kJVTCPby4MwdEKf0p7ZF'
+      : link.hostname === 'wa.me' ? '-N8eCPPy4MwdEKf0p7ZF' : '';
+    if (label) gtag('event', 'conversion', { send_to: 'AW-18635946535/' + label, value: 1.0, currency: 'INR' });
+  }, true);
+</script>"""
 
 page = HERE / "whispering-willows.html"
 src = page.read_text(encoding="utf-8")
@@ -44,6 +55,7 @@ out = f"""<!doctype html>
 <html lang="en-IN">
 <head>
 {GOOGLE_TAG}
+{TAP_TRACKING}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0F1814">
