@@ -10,6 +10,13 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 SEO_TITLE = "Whispering Willows | Jungle Resort near Mudumalai, Nilgiris"
+GOOGLE_TAG = """<!-- Google tag (Whispering Willows Google Ads) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TKWM33FL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>"""
 
 page = HERE / "whispering-willows.html"
 src = page.read_text(encoding="utf-8")
@@ -36,6 +43,7 @@ body = body[:style_start] + body[style_end:]
 out = f"""<!doctype html>
 <html lang="en-IN">
 <head>
+{GOOGLE_TAG}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0F1814">
